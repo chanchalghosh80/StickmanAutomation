@@ -24,8 +24,17 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "config.json"
 SCHEDULE_PATH = ROOT / "schedule" / "calendar_2months.json"
 CLIENT_SECRET = ROOT / "client_secret.json"
+CLIENT_SECRET_PLURAL = ROOT / "client_secrets.json"
 TOKEN_FILE = ROOT / "token.json"
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
+
+
+def _resolve_client_secret() -> Optional[Path]:
+    if CLIENT_SECRET.exists():
+        return CLIENT_SECRET
+    if CLIENT_SECRET_PLURAL.exists():
+        return CLIENT_SECRET_PLURAL
+    return None
 
 
 def _iso_publish_at(date_str: str, time_str: str, tz_name: str) -> Optional[str]:
@@ -55,7 +64,7 @@ def has_youtube_credentials() -> bool:
     """True when local OAuth files or GitHub Actions secret env vars are configured."""
     return (
         TOKEN_FILE.exists()
-        or CLIENT_SECRET.exists()
+        or _resolve_client_secret() is not None
         or bool(os.getenv("YOUTUBE_TOKEN_JSON", "").strip())
         or bool(os.getenv("YOUTUBE_CLIENT_SECRET_JSON", "").strip())
     )
@@ -84,13 +93,14 @@ def _get_service():
                     "locally once, then save the contents of token.json as the YOUTUBE_TOKEN_JSON GitHub Secret."
                 )
             env_secret = os.getenv("YOUTUBE_CLIENT_SECRET_JSON", "").strip()
-            if CLIENT_SECRET.exists():
-                flow = InstalledAppFlow.from_client_secrets_file(str(CLIENT_SECRET), SCOPES)
+            secret_file = _resolve_client_secret()
+            if secret_file is not None:
+                flow = InstalledAppFlow.from_client_secrets_file(str(secret_file), SCOPES)
             elif env_secret:
                 flow = InstalledAppFlow.from_client_config(json.loads(env_secret), SCOPES)
             else:
                 raise FileNotFoundError(
-                    f"Missing {CLIENT_SECRET}. Download OAuth Desktop credentials from Google Cloud Console."
+                    f"Missing {CLIENT_SECRET} (or {CLIENT_SECRET_PLURAL}). Download OAuth Desktop credentials from Google Cloud Console."
                 )
             creds = flow.run_local_server(port=0)
         if not (os.getenv("CI") or os.getenv("GITHUB_ACTIONS")):
