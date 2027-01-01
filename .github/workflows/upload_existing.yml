@@ -1,0 +1,123 @@
+name: Upload Rendered Artifact to YouTube
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: 'GitHub Actions run ID containing stickman-outputs-* artifact (leave blank for latest successful Daily Stickman Auto-Publish run).'
+        required: false
+        default: ''
+        type: string
+      slots:
+        description: 'Comma-separated slot IDs to upload & schedule (e.g. E01,S01).'
+        required: true
+        default: 'E01,S01'
+        type: string
+      schedule:
+        description: 'Schedule publishAt using calendar date/time (Asia/Kolkata).'
+        required: false
+        default: true
+        type: boolean
+      dry_run:
+        description: 'Print upload payloads without uploading.'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  actions: read
+  contents: write
+
+jobs:
+  upload-to-youtube:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Verify YOUTUBE_TOKEN_JSON secret is set
+        env:
+          HAS_TOKEN: ${{ secrets.YOUTUBE_TOKEN_JSON != '' }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          echo "YOUTUBE_TOKEN_JSON secret present: $HAS_TOKEN"
+          if [ "$INPUT_DRY_RUN" != "true" ] && [ "$HAS_TOKEN" != "true" ]; then
+            echo "::error::YOUTUBE_TOKEN_JSON secret is missing. Add the full contents of local token.json under Settings -> Secrets and variables -> Actions -> New repository secret."
+            exit 1
+          fi
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Download rendered videos from GitHub Actions artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_RUN_ID: ${{ inputs.run_id }}
+        run: |
+          mkdir -p _artifact_dl
+          if [ -n "$INPUT_RUN_ID" ]; then
+            RUN_ID="$INPUT_RUN_ID"
+          else
+            RUN_ID=$(gh run list --workflow=daily_publish.yml --status=success --limit=1 --json databaseId --jq '.[0].databaseId')
+          fi
+          if [ -z "$RUN_ID" ] || [ "$RUN_ID" = "null" ]; then
+            echo "::error::Could not find a successful Daily Stickman Auto-Publish run with artifacts."
+            exit 1
+          fi
+          echo "Downloading artifact from run ID: $RUN_ID"
+          gh run download "$RUN_ID" --pattern 'stickman-outputs-*' --dir _artifact_dl
+          # Copy extracted files into repo output/ regardless of single vs nested artifact layout
+          mkdir -p output/shorts output/episodes output/thumbnails
+          find _artifact_dl -type f -path '*/shorts/*' -exec cp -f {} output/shorts/ \;
+          find _artifact_dl -type f -path '*/episodes/*' -exec cp -f {} output/episodes/ \;
+          find _artifact_dl -type f -path '*/thumbnails/*' -exec cp -f {} output/thumbnails/ \;
+          # Fallback if files sit directly under output/ root inside artifact
+          ls -lh output/shorts output/episodes output/thumbnails || true
+
+      - name: Upload & schedule slots on YouTube
+        env:
+          YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+          YOUTUBE_CLIENT_SECRET_JSON: ${{ secrets.YOUTUBE_CLIENT_SECRET_JSON }}
+          INPUT_SLOTS: ${{ inputs.slots }}
+          INPUT_SCHEDULE: ${{ inputs.schedule }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          IFS=',' read -ra SLOT_ARR <<< "$INPUT_SLOTS"
+          for raw in "${SLOT_ARR[@]}"; do
+            SLOT=$(echo "$raw" | xargs)
+            [ -z "$SLOT" ] && continue
+            ARGS=(--slot "$SLOT")
+            if [ "$INPUT_SCHEDULE" = "true" ]; then
+              ARGS+=(--schedule)
+            fi
+            if [ "$INPUT_DRY_RUN" = "true" ]; then
+              ARGS+=(--dry-run)
+            fi
+            echo "=== Uploading $SLOT ==="
+            python scripts/upload_youtube.py "${ARGS[@]}"
+          done
+          python scripts/build_dashboard.py
+
+      - name: Commit updated schedule & dashboard
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add schedule/calendar_2months.json dashboard/index.html || true
+          if git diff --cached --quiet; then
+            echo "No schedule/dashboard changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: youtube upload update (${GITHUB_RUN_NUMBER}) [skip ci]"
+          git push origin main
