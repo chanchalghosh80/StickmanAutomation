@@ -85,12 +85,35 @@ def _vignette_mask(w: int, h: int, strength: float = 0.72) -> Image.Image:
     return Image.fromarray(alpha.astype(np.uint8), mode="L")
 
 
+ROOT = Path(__file__).resolve().parent.parent
+
+
+@lru_cache(maxsize=16)
+def _load_circular_logo(logo_path_str: str, size: int) -> Optional[Image.Image]:
+    fp = Path(logo_path_str)
+    if not fp.exists():
+        return None
+    try:
+        src = Image.open(fp).convert("RGBA").resize((size, size), Image.Resampling.LANCZOS)
+        mask = Image.new("L", (size, size), 0)
+        ImageDraw.Draw(mask).ellipse((0, 0, size - 1, size - 1), fill=255)
+        out = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+        out.paste(src, (0, 0), mask)
+        return out
+    except Exception:
+        return None
+
+
 class StickmanHorrorRenderer:
     """Renders individual video frames and thumbnails from storyboard JSON dicts."""
 
     def __init__(self, config: dict):
         self.config = config
         self.series_cfg = config["series"]
+        self.channel_cfg = config.get("channel", {})
+        rel_logo = self.channel_cfg.get("logo_path", "assets/branding/logo.jpg")
+        logo_p = Path(rel_logo)
+        self.logo_path = logo_p if logo_p.is_absolute() else (ROOT / logo_p)
 
     # ------------------------------------------------------------------
     # Background synthesis
@@ -855,14 +878,47 @@ class StickmanHorrorRenderer:
             d.ellipse((pad + 14, top_y + th // 2 + 6, pad + 26, top_y + th // 2 + 18), fill=(*accent, dot_alpha))
             d.text((pad + 34, top_y + 11), hud_text, fill=(242, 244, 248, 255), font=f_hud)
 
+        # Top-right channel logo + name watermark pill (with series label neatly below)
+        top_y = int(h * (0.065 if is_short else 0.05))
+        series_y = top_y
+        if self.channel_cfg.get("show_watermark", True):
+            ch_name = str(self.channel_cfg.get("name", "")).strip()
+            logo_sz = max(24, int(unit * (0.044 if is_short else 0.040)))
+            logo_img = _load_circular_logo(str(self.logo_path), logo_sz)
+            f_wm = _load_font("bold", int(unit * (0.025 if is_short else 0.022)))
+            name_disp = ch_name.upper()
+            nb = d.textbbox((0, 0), name_disp, font=f_wm) if name_disp else (0, 0, 0, 0)
+            nw, nh = nb[2] - nb[0], nb[3] - nb[1]
+            inner_gap = 10 if (logo_img is not None and name_disp) else 0
+            pill_h = max(logo_sz + 10, nh + 20)
+            pill_w = (logo_sz if logo_img is not None else 0) + inner_gap + nw + 22
+            px2 = w - pad
+            px1 = px2 - pill_w
+            py1 = top_y
+            py2 = py1 + pill_h
+            d.rounded_rectangle(
+                (px1, py1, px2, py2),
+                radius=pill_h // 2,
+                fill=(8, 10, 14, 195),
+                outline=(239, 68, 68, 190),
+                width=2,
+            )
+            cur_x = px1 + 8
+            if logo_img is not None:
+                ly = py1 + (pill_h - logo_sz) // 2
+                ov.paste(logo_img, (cur_x, ly), logo_img)
+                cur_x += logo_sz + inner_gap
+            if name_disp:
+                d.text((cur_x, py1 + pill_h // 2), name_disp, fill=(248, 250, 252, 245), font=f_wm, anchor="lm")
+            series_y = py2 + max(8, int(unit * 0.012))
+
         # Subtle series pill top-right
         if series_label:
-            f_ser = _load_font("bold", int(unit * (0.026 if is_short else 0.022)))
+            f_ser = _load_font("bold", int(unit * (0.024 if is_short else 0.020)))
             sb = d.textbbox((0, 0), series_label, font=f_ser)
             sw, sh = sb[2] - sb[0], sb[3] - sb[1]
-            top_y = int(h * (0.065 if is_short else 0.05))
-            d.rounded_rectangle((w - pad - sw - 28, top_y, w - pad, top_y + sh + 22), radius=10, fill=(0, 0, 0, 150))
-            d.text((w - pad - sw // 2 - 14, top_y + 11 + sh // 2), series_label, fill=(*accent, 235), font=f_ser, anchor="mm")
+            d.rounded_rectangle((w - pad - sw - 26, series_y, w - pad, series_y + sh + 18), radius=10, fill=(0, 0, 0, 150))
+            d.text((w - pad - sw // 2 - 13, series_y + 9 + sh // 2), series_label, fill=(*accent, 235), font=f_ser, anchor="mm")
 
         # Optional Chapter card fade (first 2.2 seconds / progress < 0.35)
         chapter = scene.get("chapter", "").strip()

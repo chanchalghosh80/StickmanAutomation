@@ -26,7 +26,10 @@ SCHEDULE_PATH = ROOT / "schedule" / "calendar_2months.json"
 CLIENT_SECRET = ROOT / "client_secret.json"
 CLIENT_SECRET_PLURAL = ROOT / "client_secrets.json"
 TOKEN_FILE = ROOT / "token.json"
-SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
+SCOPES = [
+    "https://www.googleapis.com/auth/youtube.upload",
+    "https://www.googleapis.com/auth/youtube.force-ssl",
+]
 
 
 def _resolve_client_secret() -> Optional[Path]:
@@ -108,16 +111,73 @@ def _get_service():
     return build("youtube", "v3", credentials=creds)
 
 
+def _get_or_create_playlist(yt, series_key: str, config: dict) -> Optional[str]:
+    scfg = config.get("series", {}).get(series_key, {})
+    explicit_id = str(scfg.get("playlist_id", "")).strip()
+    if explicit_id:
+        return explicit_id
+
+    playlist_name = str(scfg.get("playlist_name") or scfg.get("name") or "").strip()
+    if not playlist_name:
+        return None
+
+    page_token = None
+    while True:
+        resp = yt.playlists().list(
+            part="snippet",
+            mine=True,
+            maxResults=50,
+            pageToken=page_token,
+        ).execute()
+        for item in resp.get("items", []):
+            if item.get("snippet", {}).get("title", "").strip().lower() == playlist_name.lower():
+                return item["id"]
+        page_token = resp.get("nextPageToken")
+        if not page_token:
+            break
+
+    created = yt.playlists().insert(
+        part="snippet,status",
+        body={
+            "snippet": {
+                "title": playlist_name,
+                "description": f"{config.get('channel', {}).get('name', 'Stickman Survival Files')} — {playlist_name}",
+                "defaultLanguage": config.get("channel", {}).get("default_language", "en"),
+            },
+            "status": {"privacyStatus": "public"},
+        },
+    ).execute()
+    print(f"Created playlist '{playlist_name}' -> {created['id']}")
+    return created["id"]
+
+
+def _add_video_to_playlist(yt, video_id: str, playlist_id: str) -> None:
+    yt.playlistItems().insert(
+        part="snippet",
+        body={
+            "snippet": {
+                "playlistId": playlist_id,
+                "resourceId": {"kind": "youtube#video", "videoId": video_id},
+            }
+        },
+    ).execute()
+
+
 def build_payload(slot: dict, config: dict, schedule_publish: bool = False) -> tuple[dict, Path, Path]:
     video_path = ROOT / slot["output_video"]
     meta_path = video_path.with_suffix(".meta.json")
     meta = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {}
     thumb_rel = meta.get("thumbnail_path") or slot.get("thumbnail_path") or f"output/thumbnails/{Path(slot['storyboard_path']).stem}.png"
     thumb_path = ROOT / thumb_rel
+    ch_cfg = config["channel"]
 
-    status_body = {"privacyStatus": config["channel"].get("privacy_status", "private")}
+    status_body = {
+        "privacyStatus": ch_cfg.get("privacy_status", "private"),
+        "selfDeclaredMadeForKids": bool(ch_cfg.get("self_declared_made_for_kids", False)),
+        "containsSyntheticMedia": bool(ch_cfg.get("contains_synthetic_media", True)),
+    }
     if schedule_publish:
-        tz_name = config["channel"].get("default_upload_timezone", "Asia/Kolkata")
+        tz_name = ch_cfg.get("default_upload_timezone", "Asia/Kolkata")
         publish_at = _iso_publish_at(slot["date"], slot["upload_time"], tz_name)
         if publish_at:
             status_body["privacyStatus"] = "private"
@@ -128,13 +188,17 @@ def build_payload(slot: dict, config: dict, schedule_publish: bool = False) -> t
                 f"or <5m away; uploading with privacyStatus='{status_body['privacyStatus']}' without publishAt."
             )
 
+    default_lang = ch_cfg.get("default_language", "en")
+    audio_lang = ch_cfg.get("default_audio_language", default_lang)
+
     body = {
         "snippet": {
             "title": meta.get("title", slot["title"])[:100],
             "description": meta.get("description", slot["hook"]),
             "tags": meta.get("tags", slot.get("tags", [])),
-            "categoryId": config["channel"].get("category_id", "24"),
-            "defaultLanguage": config["channel"].get("default_language", "en"),
+            "categoryId": ch_cfg.get("category_id", "24"),
+            "defaultLanguage": default_lang,
+            "defaultAudioLanguage": audio_lang,
         },
         "status": status_body,
     }
@@ -159,10 +223,13 @@ def upload_slot(
 
     if dry_run:
         size_label = f"{video_path.stat().st_size / (1024*1024):.2f} MB" if video_path.exists() else "NOT RENDERED YET"
+        scfg = config.get("series", {}).get(slot["series"], {})
+        pl_label = scfg.get("playlist_id") or scfg.get("playlist_name") or scfg.get("name", "NONE")
         print("=== DRY RUN: YouTube Upload Payload ===")
         print(f"Slot       : {slot['id']} ({slot['format']} | {slot['date']} {slot['upload_time']})")
         print(f"Video File : {video_path} ({size_label})")
         print(f"Thumbnail  : {thumb_path if thumb_path.exists() else 'MISSING'}")
+        print(f"Playlist   : {pl_label}")
         print(json.dumps(body, indent=2))
         return None
 
@@ -189,6 +256,21 @@ def upload_slot(
             print("Uploaded custom thumbnail.")
         except Exception as exc:
             print(f"  [WARN] Video uploaded ({vid_id}), but thumbnail upload failed: {exc}")
+
+    # Assign video to its series playlist (requires youtube.force-ssl scope in token.json)
+    try:
+        pl_id = _get_or_create_playlist(yt, slot["series"], config)
+        if pl_id:
+            _add_video_to_playlist(yt, vid_id, pl_id)
+            slot["playlist_id"] = pl_id
+            SCHEDULE_PATH.write_text(json.dumps(sched, indent=2, ensure_ascii=False), encoding="utf-8")
+            print(f"Added video {vid_id} to playlist {pl_id}.")
+    except Exception as exc:
+        print(
+            f"  [WARN] Video uploaded ({vid_id}), but playlist assignment failed: {exc}\n"
+            "         Re-run `python scripts/upload_youtube.py --auth-only` once (and update YOUTUBE_TOKEN_JSON secret) "
+            "to grant playlist permission (youtube.force-ssl)."
+        )
 
     return vid_id
 
