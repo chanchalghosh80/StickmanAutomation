@@ -467,11 +467,14 @@ class StickmanHorrorRenderer:
         atype = actor.get("type", "human")
         x_start = float(actor.get("x", 0.5))
         x_end = float(actor.get("move_to_x", x_start))
+        is_moving = abs(x_end - x_start) > 0.02
         ax = _lerp(x_start, x_end, _clamp(scene_progress, 0.0, 1.0)) * w
         ay = float(actor.get("y", ground_y / h)) * h
         sc = float(actor.get("scale", 1.0))
         facing = 1 if actor.get("facing", "right") == "right" else -1
         pose = actor.get("pose", "idle")
+        if pose == "idle" and is_moving:
+            pose = "walk"
         item = actor.get("item", "none")
         expr = actor.get("expression", "scared" if atype == "human" else "blank")
 
@@ -479,9 +482,11 @@ class StickmanHorrorRenderer:
         stroke = max(4, int(unit * 0.068))
         head_r = unit * 0.165
 
-        # Subtle living motion
-        shiver = math.sin(t * 28.0) * (2.2 if expr in {"scared", "shock"} else 0.0)
-        breathe = math.sin(t * 2.8) * (unit * 0.015)
+        # Subtle living motion (desync per actor using x_start as a stable phase seed)
+        phase_seed = x_start * 9.3 + (1.7 if atype != "human" else 0.0)
+        tp = t + phase_seed
+        shiver = math.sin(tp * 29.0) * (2.4 if expr in {"scared", "shock"} else 0.0)
+        breathe = math.sin(tp * 2.9) * (unit * 0.018)
 
         if atype == "human":
             body_col = (242, 244, 246)
@@ -500,112 +505,296 @@ class StickmanHorrorRenderer:
             outline_col = (0, 0, 0)
             eye_col = (255, 42, 42)
 
-        # Compute pose joints relative to hip (0, 0) -> ground is +leg_len
+        # Limb dimensions
         leg_len = unit * 0.50
         torso_len = unit * 0.44
-        arm_len = unit * 0.36
+        arm_len = unit * 0.37
 
-        hip_y = ay - leg_len + breathe
-        if pose == "crouch":
-            hip_y = ay - leg_len * 0.62
-        elif pose == "float":
-            hip_y = ay - leg_len * 1.15 + math.sin(t * 3.0) * 14
-        elif pose == "fall":
-            hip_y = ay - leg_len * 0.35
+        # Pose-driven articulated motion:
+        # hip bounce/sway, torso lean, head tilt/nod/eye-glance,
+        # independent leg/knee angles, and independent arm/elbow angles.
+        hip_x_sway = 0.0
+        hip_bounce = 0.0
+        head_tilt = 0.0      # radians relative to torso
+        head_nod = 0.0       # vertical offset ratio of head_r
+        eye_glance = 0.0     # -1..+1 horizontal look shift
+        l_knee_bend = 0.14 * facing
+        r_knee_bend = -0.10 * facing
+        l_elbow_bend = 0.38 * facing
+        r_elbow_bend = 0.32 * facing
 
-        hip = (ax + shiver, hip_y)
-
-        # Torso lean
-        lean = 0.0
         if pose == "run":
-            lean = 0.32 * facing
-        elif pose in {"shamble", "walk"}:
-            lean = 0.14 * facing
+            ph = tp * 11.2
+            s = math.sin(ph)
+            c = math.cos(ph)
+            lean = (0.34 + abs(s) * 0.08) * facing
+            hip_bounce = -abs(s) * (unit * 0.055)
+            hip_x_sway = math.sin(ph * 0.5) * (unit * 0.016)
+            l_leg_ang = s * 0.92 * facing
+            r_leg_ang = -s * 0.92 * facing
+            # Back-swinging leg bends knee sharply for authentic sprint lift
+            l_knee_bend = -(0.18 + max(0.0, -c) * 0.95) * facing
+            r_knee_bend = -(0.18 + max(0.0, c) * 0.95) * facing
+            l_arm_ang = -s * 0.98 * facing
+            r_arm_ang = s * 0.98 * facing
+            l_elbow_bend = (0.95 + max(0.0, -s) * 0.40) * facing
+            r_elbow_bend = (0.95 + max(0.0, s) * 0.40) * facing
+            head_tilt = (-0.18 + s * 0.12) * facing
+            head_nod = -abs(c) * 0.10
+            eye_glance = 0.45 * facing
+        elif pose == "walk":
+            ph = tp * 6.0
+            s = math.sin(ph)
+            c = math.cos(ph)
+            lean = (0.14 + abs(s) * 0.04) * facing
+            hip_bounce = -abs(s) * (unit * 0.028)
+            hip_x_sway = c * (unit * 0.010)
+            l_leg_ang = s * 0.56 * facing
+            r_leg_ang = -s * 0.56 * facing
+            l_knee_bend = -(0.06 + max(0.0, -c) * 0.58) * facing
+            r_knee_bend = -(0.06 + max(0.0, c) * 0.58) * facing
+            l_arm_ang = -s * 0.56 * facing
+            r_arm_ang = s * 0.56 * facing
+            l_elbow_bend = (0.34 + max(0.0, -s) * 0.42) * facing
+            r_elbow_bend = (0.34 + max(0.0, s) * 0.42) * facing
+            head_tilt = math.sin(ph * 0.5) * 0.12 * facing
+            head_nod = -abs(s) * 0.06
+            eye_glance = math.sin(tp * 1.4) * 0.35
+        elif pose == "shamble":
+            ph = tp * 4.4
+            s = math.sin(ph)
+            c = math.cos(ph)
+            limp = max(0.0, s) * 0.18
+            twitch = 0.22 if math.sin(tp * 9.5) > 0.88 else 0.0
+            lean = (0.20 + limp) * facing
+            hip_bounce = -abs(s) * (unit * 0.032) + limp * (unit * 0.04)
+            hip_x_sway = s * (unit * 0.028) * facing
+            l_leg_ang = (s * 0.52 + 0.10) * facing
+            r_leg_ang = (-s * 0.36 - 0.12) * facing
+            l_knee_bend = -(0.24 + max(0.0, -c) * 0.52) * facing
+            r_knee_bend = -(0.12 + max(0.0, c) * 0.30) * facing
+            l_arm_ang = (1.55 + math.sin(ph) * 0.26) * facing
+            r_arm_ang = (1.28 + math.cos(ph * 1.3) * 0.28) * facing
+            l_elbow_bend = (0.18 + math.sin(tp * 5.2) * 0.26) * facing
+            r_elbow_bend = (0.30 + math.cos(tp * 6.0) * 0.28) * facing
+            head_tilt = (0.32 + math.sin(ph * 0.7) * 0.18 + twitch) * facing
+            head_nod = 0.12 + abs(s) * 0.08
+            eye_glance = math.sin(tp * 2.1) * 0.25
         elif pose == "crouch":
-            lean = 0.42 * facing
+            sw = math.sin(tp * 2.5)
+            scan = math.sin(tp * 1.6)
+            lean = (0.44 + sw * 0.06) * facing
+            hip_bounce = sw * (unit * 0.018)
+            l_leg_ang = (0.62 + sw * 0.08) * facing
+            r_leg_ang = (-0.34 - sw * 0.06) * facing
+            l_knee_bend = -(0.72 + sw * 0.08) * facing
+            r_knee_bend = -(0.48 - sw * 0.08) * facing
+            l_arm_ang = (0.62 + math.sin(tp * 2.0) * 0.18) * facing
+            r_arm_ang = (1.02 + scan * 0.20) * facing
+            l_elbow_bend = (0.58 + math.sin(tp * 2.7) * 0.18) * facing
+            r_elbow_bend = (0.46 + math.cos(tp * 2.3) * 0.16) * facing
+            head_tilt = (-0.12 + scan * 0.26) * facing
+            head_nod = math.sin(tp * 1.9) * 0.08
+            eye_glance = scan * 0.72
         elif pose == "panic":
-            lean = -0.10 * facing
+            ph = tp * 14.0
+            whip = math.sin(tp * 6.5)
+            lean = (-0.08 + math.sin(tp * 8.0) * 0.12) * facing
+            hip_bounce = -abs(math.sin(ph * 0.75)) * (unit * 0.042)
+            hip_x_sway = math.sin(tp * 9.0) * (unit * 0.025)
+            l_leg_ang = 0.28 + math.sin(ph) * 0.26
+            r_leg_ang = -0.28 - math.sin(ph) * 0.26
+            l_knee_bend = -(0.18 + abs(math.cos(ph)) * 0.34) * facing
+            r_knee_bend = -(0.18 + abs(math.sin(ph)) * 0.34) * facing
+            # Wide alternating V-flail so both hands stay clearly outside the head silhouette
+            l_arm_ang = -1.95 - math.sin(ph * 0.95) * 0.42
+            r_arm_ang = 1.95 + math.sin(ph * 0.95 + 1.2) * 0.42
+            l_elbow_bend = -0.58 - math.cos(ph * 1.3) * 0.35
+            r_elbow_bend = 0.58 + math.cos(ph * 1.3 + 0.9) * 0.35
+            head_tilt = whip * 0.32
+            head_nod = math.sin(tp * 11.0) * 0.10
+            eye_glance = whip * 0.85
+        elif pose == "flashlight":
+            scan = math.sin(tp * 1.85)
+            shift = math.sin(tp * 1.1)
+            lean = (0.10 + shift * 0.05) * facing
+            hip_bounce = math.sin(tp * 2.2) * (unit * 0.014)
+            hip_x_sway = shift * (unit * 0.018)
+            l_leg_ang = (0.24 + shift * 0.09) * facing
+            r_leg_ang = (-0.22 - shift * 0.07) * facing
+            l_knee_bend = -(0.12 + max(0.0, shift) * 0.22) * facing
+            r_knee_bend = -(0.12 + max(0.0, -shift) * 0.20) * facing
+            # Off-hand raised tensely, flexing with breath
+            l_arm_ang = (-0.58 + math.sin(tp * 2.4) * 0.22) * facing
+            l_elbow_bend = (0.68 + math.sin(tp * 3.1) * 0.22) * facing
+            # Flashlight arm sweeps widely up & down to search the dark
+            r_arm_ang = (1.38 + scan * 0.34) * facing
+            r_elbow_bend = (0.28 + math.cos(tp * 1.85) * 0.22) * facing
+            # Head & eyes track the flashlight sweep
+            head_tilt = scan * 0.24 * facing
+            head_nod = -scan * 0.10
+            eye_glance = (0.35 + scan * 0.55) * facing
+        elif pose == "knock":
+            ph = tp * 13.0
+            strike = math.sin(ph)
+            lean = (0.16 + max(0.0, strike) * 0.10) * facing
+            hip_bounce = math.sin(ph) * (unit * 0.012)
+            l_leg_ang = 0.24 * facing
+            r_leg_ang = -0.22 * facing
+            l_knee_bend = -0.14 * facing
+            r_knee_bend = -0.12 * facing
+            l_arm_ang = (0.85 + math.sin(tp * 2.5) * 0.12) * facing
+            r_arm_ang = (1.42 + strike * 0.32) * facing
+            l_elbow_bend = 0.45 * facing
+            r_elbow_bend = (0.72 - strike * 0.48) * facing
+            head_tilt = (0.10 + strike * 0.06) * facing
+            head_nod = strike * 0.06
+            eye_glance = 0.55 * facing
+        elif pose in {"point", "barricade"}:
+            push = math.sin(tp * (3.8 if pose == "barricade" else 2.2))
+            lean = (0.22 + push * 0.08) * facing
+            hip_bounce = abs(push) * (unit * 0.015)
+            l_leg_ang = (0.28 + push * 0.08) * facing
+            r_leg_ang = (-0.28 - push * 0.08) * facing
+            l_knee_bend = -(0.22 + max(0.0, push) * 0.18) * facing
+            r_knee_bend = -(0.14 + max(0.0, -push) * 0.14) * facing
+            l_arm_ang = (0.95 + push * 0.24) * facing
+            r_arm_ang = (1.55 + push * (0.28 if pose == "barricade" else 0.18)) * facing
+            l_elbow_bend = (0.48 - push * 0.24) * facing
+            r_elbow_bend = (0.34 - push * 0.22) * facing
+            head_tilt = math.sin(tp * 1.9) * 0.18 * facing
+            head_nod = push * 0.06
+            eye_glance = (0.50 + math.sin(tp * 1.4) * 0.25) * facing
+        elif pose == "fight":
+            ph = tp * 6.8
+            swing = math.sin(ph)
+            lean = (0.18 + swing * 0.20) * facing
+            hip_bounce = -abs(swing) * (unit * 0.030)
+            hip_x_sway = swing * (unit * 0.024) * facing
+            l_leg_ang = (0.42 + swing * 0.18) * facing
+            r_leg_ang = (-0.36 - swing * 0.16) * facing
+            l_knee_bend = -(0.28 + max(0.0, swing) * 0.26) * facing
+            r_knee_bend = -(0.22 + max(0.0, -swing) * 0.24) * facing
+            l_arm_ang = (-0.78 - swing * 0.36) * facing
+            r_arm_ang = (1.28 + swing * 0.72) * facing
+            l_elbow_bend = 0.75 * facing
+            r_elbow_bend = (0.52 - swing * 0.36) * facing
+            head_tilt = (-0.10 + swing * 0.18) * facing
+            head_nod = -abs(swing) * 0.08
+            eye_glance = 0.60 * facing
+        elif pose == "float":
+            ph = tp * 2.6
+            lean = math.sin(ph * 0.7) * 0.16 * facing
+            hip_bounce = math.sin(ph) * (unit * 0.055)
+            hip_x_sway = math.cos(ph * 0.6) * (unit * 0.035)
+            l_leg_ang = 0.12 + math.sin(ph - 0.5) * 0.22
+            r_leg_ang = -0.10 - math.sin(ph + 0.3) * 0.22
+            l_knee_bend = (-0.18 + math.cos(ph - 0.5) * 0.28) * facing
+            r_knee_bend = (-0.18 + math.cos(ph + 0.3) * 0.28) * facing
+            l_arm_ang = (1.22 + math.sin(ph - 0.4) * 0.36) * facing
+            r_arm_ang = (1.52 + math.cos(ph + 0.2) * 0.36) * facing
+            l_elbow_bend = (0.28 + math.sin(ph * 1.3) * 0.30) * facing
+            r_elbow_bend = (0.28 + math.cos(ph * 1.3) * 0.30) * facing
+            head_tilt = math.sin(ph * 0.9) * 0.28
+            head_nod = math.cos(ph) * 0.08
+            eye_glance = math.sin(ph * 0.8) * 0.40
+        elif pose == "climb":
+            ph = tp * 5.2
+            s = math.sin(ph)
+            lean = (0.26 + math.cos(ph) * 0.06) * facing
+            hip_bounce = -abs(s) * (unit * 0.030)
+            l_leg_ang = (s * 0.64 + 0.34) * facing
+            r_leg_ang = (-s * 0.64 + 0.26) * facing
+            l_knee_bend = -(0.55 + max(0.0, s) * 0.45) * facing
+            r_knee_bend = -(0.55 + max(0.0, -s) * 0.45) * facing
+            l_arm_ang = (2.15 + s * 0.42) * facing
+            r_arm_ang = (2.45 - s * 0.42) * facing
+            l_elbow_bend = (0.45 + max(0.0, -s) * 0.50) * facing
+            r_elbow_bend = (0.45 + max(0.0, s) * 0.50) * facing
+            head_tilt = (-0.28 + s * 0.12) * facing
+            head_nod = -0.14
+            eye_glance = 0.25 * facing
         elif pose == "fall":
-            lean = -1.15 * facing
+            ph = tp * 7.5
+            lean = (-1.05 + math.sin(ph * 0.6) * 0.18) * facing
+            hip_bounce = math.sin(ph) * (unit * 0.020)
+            l_leg_ang = 0.45 + math.sin(ph) * 0.42
+            r_leg_ang = -0.30 + math.cos(ph * 1.1) * 0.38
+            l_knee_bend = (-0.50 + math.cos(ph) * 0.35) * facing
+            r_knee_bend = (-0.42 - math.sin(ph) * 0.30) * facing
+            l_arm_ang = (-1.85 + math.sin(ph * 1.2) * 0.55)
+            r_arm_ang = (1.95 + math.cos(ph * 1.1) * 0.55)
+            l_elbow_bend = -0.55
+            r_elbow_bend = 0.55
+            head_tilt = (0.35 + math.sin(ph) * 0.25) * facing
+            head_nod = 0.08
+            eye_glance = math.sin(ph) * 0.50
+        else:  # idle — alive breathing, gentle arm/elbow sway, knee shift, nervous look-around
+            sw = math.sin(tp * 2.1)
+            look = math.sin(tp * 1.35)
+            lean = sw * 0.045 * facing
+            hip_bounce = math.sin(tp * 2.9) * (unit * 0.010)
+            hip_x_sway = math.sin(tp * 1.2) * (unit * 0.012)
+            l_leg_ang = 0.18 + math.sin(tp * 1.2) * 0.05
+            r_leg_ang = -0.18 + math.sin(tp * 1.2) * 0.05
+            l_knee_bend = -(0.06 + abs(math.sin(tp * 1.2)) * 0.10) * facing
+            r_knee_bend = -(0.06 + abs(math.cos(tp * 1.2)) * 0.10) * facing
+            l_arm_ang = -0.24 + math.sin(tp * 2.1) * 0.16
+            r_arm_ang = 0.24 + math.sin(tp * 2.3 + 0.9) * 0.20
+            l_elbow_bend = (0.28 + math.sin(tp * 2.1 + 0.6) * 0.22) * facing
+            r_elbow_bend = (0.28 + math.cos(tp * 2.3) * 0.24) * facing
+            head_tilt = look * (0.24 if expr in {"scared", "shock"} else 0.14)
+            head_nod = math.sin(tp * 2.9) * 0.05
+            eye_glance = look * (0.78 if expr in {"scared", "shock"} else 0.45)
 
+        hip_y = ay - leg_len + breathe + hip_bounce
+        if pose == "crouch":
+            hip_y = ay - leg_len * 0.62 + breathe + hip_bounce
+        elif pose == "float":
+            hip_y = ay - leg_len * 1.15 + hip_bounce
+        elif pose == "fall":
+            hip_y = ay - leg_len * 0.35 + hip_bounce
+
+        hip = (ax + shiver + hip_x_sway, hip_y)
         shoulder = (
             hip[0] + math.sin(lean) * torso_len,
             hip[1] - math.cos(lean) * torso_len,
         )
+        # Neck allows head to tilt/nod independently of the torso
+        neck_len = unit * 0.075
+        head_ang = lean + head_tilt
         head_c = (
-            shoulder[0] + math.sin(lean) * (head_r + unit * 0.06),
-            shoulder[1] - math.cos(lean) * (head_r + unit * 0.06),
+            shoulder[0] + math.sin(head_ang) * (head_r + neck_len),
+            shoulder[1] - math.cos(head_ang) * (head_r + neck_len) + head_nod * head_r,
         )
 
-        # Gait phase
-        if pose == "run":
-            ph = t * 11.5
-            l_leg_ang, r_leg_ang = math.sin(ph) * 0.85, -math.sin(ph) * 0.85
-            l_arm_ang, r_arm_ang = -math.sin(ph) * 0.9, math.sin(ph) * 0.9
-        elif pose in {"walk", "shamble"}:
-            ph = t * (4.2 if pose == "shamble" else 5.8)
-            l_leg_ang, r_leg_ang = math.sin(ph) * 0.48, -math.sin(ph) * 0.48
-            if pose == "shamble":
-                l_arm_ang, r_arm_ang = 1.48 * facing, 1.32 * facing + math.sin(ph) * 0.15
-            else:
-                l_arm_ang, r_arm_ang = -math.sin(ph) * 0.45, math.sin(ph) * 0.45
-        elif pose == "crouch":
-            l_leg_ang, r_leg_ang = 0.55 * facing, -0.25 * facing
-            l_arm_ang, r_arm_ang = 0.65 * facing, 0.95 * facing
-        elif pose == "panic":
-            l_leg_ang, r_leg_ang = 0.25, -0.25
-            l_arm_ang = -2.45 + math.sin(t * 16.0) * 0.22
-            r_arm_ang = 2.45 - math.sin(t * 16.0) * 0.22
-        elif pose == "flashlight":
-            l_leg_ang, r_leg_ang = 0.22, -0.20
-            l_arm_ang, r_arm_ang = -0.62 * facing, 1.42 * facing + math.sin(t * 1.9) * 0.08
-        elif pose in {"point", "barricade", "knock"}:
-            l_leg_ang, r_leg_ang = 0.22, -0.22
-            knock_off = math.sin(t * 14.0) * 0.25 if pose == "knock" else 0.0
-            l_arm_ang, r_arm_ang = 0.95 * facing, 1.52 * facing + knock_off
-        elif pose == "fight":
-            l_leg_ang, r_leg_ang = 0.40, -0.34
-            swing = math.sin(t * 7.0) * 0.45
-            l_arm_ang, r_arm_ang = -0.7 * facing, 1.25 * facing + swing
-        elif pose == "float":
-            l_leg_ang, r_leg_ang = 0.12 + math.sin(t * 2.2) * 0.08, -0.10 - math.sin(t * 2.2) * 0.08
-            l_arm_ang, r_arm_ang = 1.3 * facing, 1.5 * facing
-        elif pose == "climb":
-            ph = t * 5.0
-            l_leg_ang, r_leg_ang = math.sin(ph) * 0.55 + 0.3 * facing, -math.sin(ph) * 0.55 + 0.2 * facing
-            l_arm_ang, r_arm_ang = 2.2 * facing + math.sin(ph) * 0.25, 2.5 * facing - math.sin(ph) * 0.25
-        else:  # idle
-            l_leg_ang, r_leg_ang = 0.17, -0.17
-            l_arm_ang, r_arm_ang = -0.22, 0.22
-
-        def leg_end(ang: float, is_front: bool) -> Tuple[Tuple[float, float], Tuple[float, float]]:
+        def leg_end(ang: float, knee_bend: float) -> Tuple[Tuple[float, float], Tuple[float, float]]:
             knee = (
                 hip[0] + math.sin(ang) * (leg_len * 0.54),
                 hip[1] + math.cos(ang) * (leg_len * 0.54),
             )
-            bend = (-0.28 if pose in {"run", "crouch"} else -0.05) * facing if not is_front else 0.08 * facing
+            foot_y_raw = knee[1] + math.cos(ang + knee_bend) * (leg_len * 0.50)
             foot = (
-                knee[0] + math.sin(ang + bend) * (leg_len * 0.50),
-                min(ay + 4, knee[1] + math.cos(ang + bend) * (leg_len * 0.50)) if pose != "float" else knee[1] + math.cos(ang) * (leg_len * 0.48),
+                knee[0] + math.sin(ang + knee_bend) * (leg_len * 0.50),
+                min(ay + 4, foot_y_raw) if pose != "float" else foot_y_raw,
             )
             return knee, foot
 
-        def arm_end(ang: float) -> Tuple[Tuple[float, float], Tuple[float, float]]:
+        def arm_end(ang: float, elbow_bend: float) -> Tuple[Tuple[float, float], Tuple[float, float]]:
             elbow = (
                 shoulder[0] + math.sin(ang) * (arm_len * 0.52),
                 shoulder[1] + math.cos(ang) * (arm_len * 0.52),
             )
-            bend = 0.35 * facing if pose not in {"shamble", "panic"} else 0.12 * facing
             hand = (
-                elbow[0] + math.sin(ang + bend) * (arm_len * 0.50),
-                elbow[1] + math.cos(ang + bend) * (arm_len * 0.50),
+                elbow[0] + math.sin(ang + elbow_bend) * (arm_len * 0.50),
+                elbow[1] + math.cos(ang + elbow_bend) * (arm_len * 0.50),
             )
             return elbow, hand
 
-        lk, lf = leg_end(l_leg_ang, False)
-        rk, rf = leg_end(r_leg_ang, True)
-        le, lh = arm_end(l_arm_ang)
-        re, rh = arm_end(r_arm_ang)
+        lk, lf = leg_end(l_leg_ang, l_knee_bend)
+        rk, rf = leg_end(r_leg_ang, r_knee_bend)
+        le, lh = arm_end(l_arm_ang, l_elbow_bend)
+        re, rh = arm_end(r_arm_ang, r_elbow_bend)
 
         # Draw on RGBA layer so ghosts can be translucent and actors pop with outlines
         layer = Image.new("RGBA", (w, h), (0, 0, 0, 0))
@@ -614,17 +803,22 @@ class StickmanHorrorRenderer:
         bc = (*body_col, alpha)
         oc = (*outline_col, alpha)
 
-        # Contact shadow on ground
+        # Contact shadow on ground (shifts slightly with hip sway/bounce)
         if pose != "float":
-            sr = unit * 0.28
-            ld.ellipse((ax - sr, ay - unit * 0.04, ax + sr, ay + unit * 0.05), fill=(0, 0, 0, 110))
+            sr = unit * (0.28 - _clamp(abs(hip_bounce) / max(1.0, unit) * 0.8, 0.0, 0.08))
+            ld.ellipse((hip[0] - sr, ay - unit * 0.04, hip[0] + sr, ay + unit * 0.05), fill=(0, 0, 0, 110))
+
+        # Subtle angled feet for readable step direction
+        toe_len = max(8, unit * 0.09)
+        l_toe = (lf[0] + facing * toe_len, lf[1] - (toe_len * 0.15 if pose == "run" else 0.0))
+        r_toe = (rf[0] + facing * toe_len, rf[1] - (toe_len * 0.15 if pose == "run" else 0.0))
 
         # Limbs: rounded caps via joint circles + outline first, then core stroke
         joints = [hip, shoulder, lk, lf, rk, rf, le, lh, re, rh]
         segments = [
-            (hip, lk), (lk, lf),
-            (hip, rk), (rk, rf),
-            (hip, shoulder),
+            (hip, lk), (lk, lf), (lf, l_toe),
+            (hip, rk), (rk, rf), (rf, r_toe),
+            (hip, shoulder), (shoulder, head_c),
             (shoulder, le), (le, lh),
             (shoulder, re), (re, rh),
         ]
@@ -661,9 +855,9 @@ class StickmanHorrorRenderer:
             fill=bc,
         )
 
-        # Eyes & expression
-        ex_off = facing * head_r * 0.22
-        ey = head_c[1] - head_r * 0.14
+        # Eyes & expression (shift dynamically with head turn & glance)
+        ex_off = eye_glance * head_r * 0.30 + math.sin(head_tilt) * head_r * 0.18
+        ey = head_c[1] - head_r * 0.14 + head_nod * head_r * 0.35
         er = max(2.2, head_r * (0.14 if expr == "shock" else 0.12))
         for dx in (-head_r * 0.30, head_r * 0.30):
             ecx = head_c[0] + ex_off * 0.55 + dx
