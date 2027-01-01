@@ -1,0 +1,102 @@
+{
+  "id": "S03",
+  "series": "haunted",
+  "format": "short",
+  "title": "3 Rules to Survive Blackwood Manor After Midnight",
+  "hook": "Rule #1: When the clock stops, kill every light immediately.",
+  "description": "Three rules nailed inside the hallway closet of Blackwood Manor. I broke Rule #1 at 12:07 AM.\n\n#shorts #hauntedhouse #stickmanhorror #ghoststory #scarystories",
+  "tags": ["shorts", "haunted house", "blackwood manor", "stickman horror", "rules horror"],
+  "thumbnail": {
+    "headline": "3 RULES",
+    "subline": "LIGHTS OUT",
+    "scene_preset": "mansion",
+    "actor_pose": "flashlight",
+    "threat": "ghost",
+    "accent": "#ef4444"
+  },
+  "voice": "en-GB-RyanNeural",
+  "scenes": [
+    {
+      "id": "sc_01",
+      "duration": 6.5,
+      "hud": "RULE #1 • 12:07 AM",
+      "background": "mansion",
+      "lighting": "storm",
+      "weather": "rain",
+      "camera": "zoom_in",
+      "narration": "Rule one of Blackwood Manor: when the grandfather clock stops ticking, blow out your candle immediately.",
+      "caption_style": "warning",
+      "sfx": ["thunder", "wind_gust"],
+      "actors": [
+        {"id": "hero", "type": "human", "x": 0.45, "y": 0.69, "scale": 1.15, "facing": "right", "pose": "walk", "item": "candle", "expression": "scared"}
+      ],
+      "props": [{"type": "clock", "x": 0.80, "y": 0.69, "label": "12:07"}]
+    },
+    {
+      "id": "sc_02",
+      "duration": 6.5,
+      "hud": "ATTIC • RULE #2",
+      "background": "attic",
+      "lighting": "candle",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Rule two: never answer footsteps from the attic. Dust footprints always appear facing the ceiling.",
+      "caption_style": "kinetic",
+      "sfx": ["door_creak", "footsteps"],
+      "actors": [
+        {"id": "hero", "type": "human", "x": 0.34, "y": 0.69, "scale": 1.15, "facing": "right", "pose": "idle", "item": "candle", "expression": "scared"}
+      ],
+      "props": [{"type": "crate", "x": 0.72, "y": 0.69}]
+    },
+    {
+      "id": "sc_03",
+      "duration": 6.8,
+      "hud": "12:07 AM • FROZEN",
+      "background": "corridor",
+      "lighting": "flicker",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "My phone froze at twelve oh seven. A pale figure floated down the hall—wearing my own jacket.",
+      "caption_style": "warning",
+      "sfx": ["riser", "heartbeat"],
+      "actors": [
+        {"id": "hero", "type": "human", "x": 0.25, "y": 0.69, "scale": 1.12, "facing": "right", "pose": "panic", "item": "candle", "expression": "shock"},
+        {"id": "ghost_1", "type": "ghost", "x": 0.78, "y": 0.69, "scale": 1.28, "facing": "left", "pose": "float", "expression": "blank", "move_to_x": 0.56}
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_04",
+      "duration": 6.8,
+      "hud": "BASEMENT • RULE #3",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "fog",
+      "camera": "zoom_in",
+      "narration": "Rule three: do not blink near mirrors. I blinked once, and my reflection smiled a second too late.",
+      "caption_style": "warning",
+      "sfx": ["scream_sting", "glass_break"],
+      "actors": [
+        {"id": "hero", "type": "human", "x": 0.38, "y": 0.69, "scale": 1.18, "facing": "right", "pose": "run", "item": "key", "expression": "shock", "move_to_x": 0.20},
+        {"id": "ghost_1", "type": "ghost", "x": 0.74, "y": 0.69, "scale": 1.35, "facing": "left", "pose": "float", "move_to_x": 0.52}
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_05",
+      "duration": 6.0,
+      "hud": "BLACKWOOD MANOR",
+      "background": "mansion",
+      "lighting": "storm",
+      "weather": "rain",
+      "camera": "zoom_out",
+      "narration": "Which rule would you break first? Follow for Episode One of Blackwood Manor.",
+      "caption_style": "kinetic",
+      "sfx": ["thunder"],
+      "actors": [
+        {"id": "hero", "type": "human", "x": 0.50, "y": 0.69, "scale": 1.16, "facing": "right", "pose": "idle", "item": "candle", "expression": "scared"}
+      ],
+      "props": []
+    }
+  ]
+}

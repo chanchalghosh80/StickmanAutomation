@@ -1,0 +1,827 @@
+{
+  "id": "E12",
+  "series": "island",
+  "format": "episode",
+  "title": "Inside the Island's Hidden Concrete Bunker (Ep. 3)",
+  "hook": "The bunker hatch had four locks—all of them bolted from the outside.",
+  "description": "The bunker hatch had four locks—all of them bolted from the outside.\n\nEntering the coastal bunker reveals a map of the island showing it moves coordinates every 12 hours and a working boat key.\n\nSeries: Mysterious Island: Zero Coordinates\nSubscribe to STICKMAN AFTER DARK (@StickmanAfterDark) for daily Stickman Horror & Survival stories!\n\nChapters:\n00:00 Breaking the Seal\n01:35 Zero-Coordinates Map\n03:20 The Flooded Hallway\n05:10 Powering the Radio\n06:55 Siren Across the Island\n08:10 One Key, One Boat\n\n#stickmanhorror #stickmansurvival #mysteriousisland #scarystoriesanimated #horroranimation #survivalstory",
+  "tags": [
+    "stickman horror",
+    "stickman survival",
+    "mysterious island",
+    "scary stories animated",
+    "horror animation",
+    "survival story"
+  ],
+  "thumbnail": {
+    "headline": "THE HATCH",
+    "subline": "BOLTED SHUT",
+    "scene_preset": "beach",
+    "actor_pose": "flashlight",
+    "threat": "shadow",
+    "accent": "#38bdf8"
+  },
+  "voice": "en-US-AndrewNeural",
+  "scenes": [
+    {
+      "id": "sc_01",
+      "duration": 21.2,
+      "hud": "EP 3 • BREAKING THE SEAL",
+      "chapter": "Breaking the Seal",
+      "background": "beach",
+      "lighting": "moonlight",
+      "weather": "fog",
+      "camera": "zoom_in",
+      "narration": "The bunker hatch had four locks—all of them bolted from the outside.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "wind_gust"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_02",
+      "duration": 21.2,
+      "hud": "EP 3 • BREAKING THE SEAL",
+      "chapter": "",
+      "background": "jungle",
+      "lighting": "flashlight",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 1, Breaking the Seal. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "radio_static"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_03",
+      "duration": 21.2,
+      "hud": "EP 3 • BREAKING THE SEAL",
+      "chapter": "",
+      "background": "cliff",
+      "lighting": "storm",
+      "weather": "fog",
+      "camera": "shake_soft",
+      "narration": "Chapter 1, Breaking the Seal. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "footsteps"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.46
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_04",
+      "duration": 21.2,
+      "hud": "EP 3 • BREAKING THE SEAL",
+      "chapter": "",
+      "background": "shelter",
+      "lighting": "sunrise",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 1, Breaking the Seal. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.52
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_05",
+      "duration": 21.2,
+      "hud": "EP 3 • ZERO-COORDINATES MAP",
+      "chapter": "Zero-Coordinates Map",
+      "background": "jungle",
+      "lighting": "flashlight",
+      "weather": "fog",
+      "camera": "zoom_in",
+      "narration": "Chapter 2, Zero-Coordinates Map. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "radio_static"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_06",
+      "duration": 21.2,
+      "hud": "EP 3 • ZERO-COORDINATES MAP",
+      "chapter": "",
+      "background": "cliff",
+      "lighting": "storm",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 2, Zero-Coordinates Map. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "footsteps"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_07",
+      "duration": 21.2,
+      "hud": "EP 3 • ZERO-COORDINATES MAP",
+      "chapter": "",
+      "background": "shelter",
+      "lighting": "sunrise",
+      "weather": "fog",
+      "camera": "shake_soft",
+      "narration": "Chapter 2, Zero-Coordinates Map. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.46
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_08",
+      "duration": 21.2,
+      "hud": "EP 3 • ZERO-COORDINATES MAP",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "moonlight",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 2, Zero-Coordinates Map. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "riser"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.52
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_09",
+      "duration": 21.2,
+      "hud": "EP 3 • THE FLOODED HALLWAY",
+      "chapter": "The Flooded Hallway",
+      "background": "cliff",
+      "lighting": "storm",
+      "weather": "fog",
+      "camera": "zoom_in",
+      "narration": "Chapter 3, The Flooded Hallway. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "footsteps"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_10",
+      "duration": 21.2,
+      "hud": "EP 3 • THE FLOODED HALLWAY",
+      "chapter": "",
+      "background": "shelter",
+      "lighting": "sunrise",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 3, The Flooded Hallway. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_11",
+      "duration": 21.2,
+      "hud": "EP 3 • THE FLOODED HALLWAY",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "moonlight",
+      "weather": "fog",
+      "camera": "shake_soft",
+      "narration": "Chapter 3, The Flooded Hallway. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "riser"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "radio",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_12",
+      "duration": 21.2,
+      "hud": "EP 3 • THE FLOODED HALLWAY",
+      "chapter": "",
+      "background": "beach",
+      "lighting": "flashlight",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 3, The Flooded Hallway. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "thunder"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "radio",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_13",
+      "duration": 21.2,
+      "hud": "EP 3 • POWERING THE RADIO",
+      "chapter": "Powering the Radio",
+      "background": "shelter",
+      "lighting": "sunrise",
+      "weather": "fog",
+      "camera": "zoom_in",
+      "narration": "Chapter 4, Powering the Radio. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_14",
+      "duration": 21.2,
+      "hud": "EP 3 • POWERING THE RADIO",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "moonlight",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 4, Powering the Radio. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "riser"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_15",
+      "duration": 21.2,
+      "hud": "EP 3 • POWERING THE RADIO",
+      "chapter": "",
+      "background": "beach",
+      "lighting": "flashlight",
+      "weather": "fog",
+      "camera": "shake_soft",
+      "narration": "Chapter 4, Powering the Radio. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "thunder"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "radio",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_16",
+      "duration": 21.2,
+      "hud": "EP 3 • POWERING THE RADIO",
+      "chapter": "",
+      "background": "jungle",
+      "lighting": "storm",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 4, Powering the Radio. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "wind_gust"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "radio",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_17",
+      "duration": 21.2,
+      "hud": "EP 3 • SIREN ACROSS THE ISLAND",
+      "chapter": "Siren Across the Island",
+      "background": "blackout",
+      "lighting": "moonlight",
+      "weather": "fog",
+      "camera": "zoom_in",
+      "narration": "Chapter 5, Siren Across the Island. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "riser"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_18",
+      "duration": 21.2,
+      "hud": "EP 3 • SIREN ACROSS THE ISLAND",
+      "chapter": "",
+      "background": "beach",
+      "lighting": "flashlight",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 5, Siren Across the Island. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "thunder"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_19",
+      "duration": 21.2,
+      "hud": "EP 3 • SIREN ACROSS THE ISLAND",
+      "chapter": "",
+      "background": "jungle",
+      "lighting": "storm",
+      "weather": "fog",
+      "camera": "shake_soft",
+      "narration": "Chapter 5, Siren Across the Island. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "wind_gust"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "radio",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_20",
+      "duration": 21.2,
+      "hud": "EP 3 • SIREN ACROSS THE ISLAND",
+      "chapter": "",
+      "background": "cliff",
+      "lighting": "sunrise",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 5, Siren Across the Island. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "radio_static"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "radio",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_21",
+      "duration": 21.2,
+      "hud": "EP 3 • ONE KEY, ONE BOAT",
+      "chapter": "One Key, One Boat",
+      "background": "beach",
+      "lighting": "flashlight",
+      "weather": "fog",
+      "camera": "zoom_in",
+      "narration": "Chapter 6, One Key, One Boat. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "thunder"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_22",
+      "duration": 21.2,
+      "hud": "EP 3 • ONE KEY, ONE BOAT",
+      "chapter": "",
+      "background": "jungle",
+      "lighting": "storm",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 6, One Key, One Boat. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "wind_gust"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_23",
+      "duration": 21.2,
+      "hud": "EP 3 • ONE KEY, ONE BOAT",
+      "chapter": "",
+      "background": "cliff",
+      "lighting": "sunrise",
+      "weather": "fog",
+      "camera": "shake_soft",
+      "narration": "Chapter 6, One Key, One Boat. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "radio_static"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "radio",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_24",
+      "duration": 21.2,
+      "hud": "EP 3 • ONE KEY, ONE BOAT",
+      "chapter": "",
+      "background": "shelter",
+      "lighting": "moonlight",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 6, One Key, One Boat. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "footsteps"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "radio",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    }
+  ]
+}

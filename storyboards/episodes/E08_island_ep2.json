@@ -1,0 +1,827 @@
+{
+  "id": "E08",
+  "series": "island",
+  "format": "episode",
+  "title": "Never Follow the Lights in the Jungle at Night (Ep. 2)",
+  "hook": "The flare wasn't a rescue team. It was a lure.",
+  "description": "The flare wasn't a rescue team. It was a lure.\n\nTracking the glowing signal leads to abandoned research tents, a warning tape recorder, and glowing spores in the dark canopy.\n\nSeries: Mysterious Island: Zero Coordinates\nSubscribe to STICKMAN AFTER DARK (@StickmanAfterDark) for daily Stickman Horror & Survival stories!\n\nChapters:\n00:00 Chasing the Flare\n01:30 Abandoned Lab Tent\n03:15 Tape #09 Playback\n05:00 Something Tall Between Palms\n06:45 Cliffside Hideout\n07:40 The Tide Is Rising\n\n#stickmanhorror #stickmansurvival #mysteriousisland #scarystoriesanimated #horroranimation #survivalstory",
+  "tags": [
+    "stickman horror",
+    "stickman survival",
+    "mysterious island",
+    "scary stories animated",
+    "horror animation",
+    "survival story"
+  ],
+  "thumbnail": {
+    "headline": "NOT RESCUE",
+    "subline": "RUN NOW",
+    "scene_preset": "beach",
+    "actor_pose": "flashlight",
+    "threat": "shadow",
+    "accent": "#38bdf8"
+  },
+  "voice": "en-US-AndrewNeural",
+  "scenes": [
+    {
+      "id": "sc_01",
+      "duration": 20.0,
+      "hud": "EP 2 • CHASING THE FLARE",
+      "chapter": "Chasing the Flare",
+      "background": "beach",
+      "lighting": "moonlight",
+      "weather": "fog",
+      "camera": "zoom_in",
+      "narration": "The flare wasn't a rescue team. It was a lure.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "wind_gust"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_02",
+      "duration": 20.0,
+      "hud": "EP 2 • CHASING THE FLARE",
+      "chapter": "",
+      "background": "jungle",
+      "lighting": "flashlight",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 1, Chasing the Flare. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "radio_static"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_03",
+      "duration": 20.0,
+      "hud": "EP 2 • CHASING THE FLARE",
+      "chapter": "",
+      "background": "cliff",
+      "lighting": "storm",
+      "weather": "fog",
+      "camera": "shake_soft",
+      "narration": "Chapter 1, Chasing the Flare. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "footsteps"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.46
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_04",
+      "duration": 20.0,
+      "hud": "EP 2 • CHASING THE FLARE",
+      "chapter": "",
+      "background": "shelter",
+      "lighting": "sunrise",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 1, Chasing the Flare. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.52
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_05",
+      "duration": 20.0,
+      "hud": "EP 2 • ABANDONED LAB TENT",
+      "chapter": "Abandoned Lab Tent",
+      "background": "jungle",
+      "lighting": "flashlight",
+      "weather": "fog",
+      "camera": "zoom_in",
+      "narration": "Chapter 2, Abandoned Lab Tent. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "radio_static"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_06",
+      "duration": 20.0,
+      "hud": "EP 2 • ABANDONED LAB TENT",
+      "chapter": "",
+      "background": "cliff",
+      "lighting": "storm",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 2, Abandoned Lab Tent. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "footsteps"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_07",
+      "duration": 20.0,
+      "hud": "EP 2 • ABANDONED LAB TENT",
+      "chapter": "",
+      "background": "shelter",
+      "lighting": "sunrise",
+      "weather": "fog",
+      "camera": "shake_soft",
+      "narration": "Chapter 2, Abandoned Lab Tent. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.46
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_08",
+      "duration": 20.0,
+      "hud": "EP 2 • ABANDONED LAB TENT",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "moonlight",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 2, Abandoned Lab Tent. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "riser"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.52
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_09",
+      "duration": 20.0,
+      "hud": "EP 2 • TAPE #09 PLAYBACK",
+      "chapter": "Tape #09 Playback",
+      "background": "cliff",
+      "lighting": "storm",
+      "weather": "fog",
+      "camera": "zoom_in",
+      "narration": "Chapter 3, Tape #09 Playback. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "footsteps"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_10",
+      "duration": 20.0,
+      "hud": "EP 2 • TAPE #09 PLAYBACK",
+      "chapter": "",
+      "background": "shelter",
+      "lighting": "sunrise",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 3, Tape #09 Playback. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_11",
+      "duration": 20.0,
+      "hud": "EP 2 • TAPE #09 PLAYBACK",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "moonlight",
+      "weather": "fog",
+      "camera": "shake_soft",
+      "narration": "Chapter 3, Tape #09 Playback. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "riser"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "radio",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_12",
+      "duration": 20.0,
+      "hud": "EP 2 • TAPE #09 PLAYBACK",
+      "chapter": "",
+      "background": "beach",
+      "lighting": "flashlight",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 3, Tape #09 Playback. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "thunder"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "radio",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_13",
+      "duration": 20.0,
+      "hud": "EP 2 • SOMETHING TALL BETWEEN PALMS",
+      "chapter": "Something Tall Between Palms",
+      "background": "shelter",
+      "lighting": "sunrise",
+      "weather": "fog",
+      "camera": "zoom_in",
+      "narration": "Chapter 4, Something Tall Between Palms. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_14",
+      "duration": 20.0,
+      "hud": "EP 2 • SOMETHING TALL BETWEEN PALMS",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "moonlight",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 4, Something Tall Between Palms. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "riser"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_15",
+      "duration": 20.0,
+      "hud": "EP 2 • SOMETHING TALL BETWEEN PALMS",
+      "chapter": "",
+      "background": "beach",
+      "lighting": "flashlight",
+      "weather": "fog",
+      "camera": "shake_soft",
+      "narration": "Chapter 4, Something Tall Between Palms. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "thunder"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "radio",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_16",
+      "duration": 20.0,
+      "hud": "EP 2 • SOMETHING TALL BETWEEN PALMS",
+      "chapter": "",
+      "background": "jungle",
+      "lighting": "storm",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 4, Something Tall Between Palms. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "wind_gust"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "radio",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_17",
+      "duration": 20.0,
+      "hud": "EP 2 • CLIFFSIDE HIDEOUT",
+      "chapter": "Cliffside Hideout",
+      "background": "blackout",
+      "lighting": "moonlight",
+      "weather": "fog",
+      "camera": "zoom_in",
+      "narration": "Chapter 5, Cliffside Hideout. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "riser"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_18",
+      "duration": 20.0,
+      "hud": "EP 2 • CLIFFSIDE HIDEOUT",
+      "chapter": "",
+      "background": "beach",
+      "lighting": "flashlight",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 5, Cliffside Hideout. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "thunder"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_19",
+      "duration": 20.0,
+      "hud": "EP 2 • CLIFFSIDE HIDEOUT",
+      "chapter": "",
+      "background": "jungle",
+      "lighting": "storm",
+      "weather": "fog",
+      "camera": "shake_soft",
+      "narration": "Chapter 5, Cliffside Hideout. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "wind_gust"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "radio",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_20",
+      "duration": 20.0,
+      "hud": "EP 2 • CLIFFSIDE HIDEOUT",
+      "chapter": "",
+      "background": "cliff",
+      "lighting": "sunrise",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 5, Cliffside Hideout. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "radio_static"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "radio",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_21",
+      "duration": 20.0,
+      "hud": "EP 2 • THE TIDE IS RISING",
+      "chapter": "The Tide Is Rising",
+      "background": "beach",
+      "lighting": "flashlight",
+      "weather": "fog",
+      "camera": "zoom_in",
+      "narration": "Chapter 6, The Tide Is Rising. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "thunder"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_22",
+      "duration": 20.0,
+      "hud": "EP 2 • THE TIDE IS RISING",
+      "chapter": "",
+      "background": "jungle",
+      "lighting": "storm",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 6, The Tide Is Rising. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "wind_gust"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "radio",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_23",
+      "duration": 20.0,
+      "hud": "EP 2 • THE TIDE IS RISING",
+      "chapter": "",
+      "background": "cliff",
+      "lighting": "sunrise",
+      "weather": "fog",
+      "camera": "shake_soft",
+      "narration": "Chapter 6, The Tide Is Rising. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "radio_static"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "radio",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_24",
+      "duration": 20.0,
+      "hud": "EP 2 • THE TIDE IS RISING",
+      "chapter": "",
+      "background": "shelter",
+      "lighting": "moonlight",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 6, The Tide Is Rising. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "footsteps"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "radio",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    }
+  ]
+}

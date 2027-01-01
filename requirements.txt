@@ -1,0 +1,12 @@
+# Core (already pre-installed in most Python media environments)
+Pillow>=10.0.0
+numpy>=1.24.0
+edge-tts>=6.1.12
+
+# Optional: AI Script Generation (Gemini)
+google-genai>=1.0.0
+
+# Optional: YouTube Data API v3 Auto-Uploader
+google-api-python-client>=2.100.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0

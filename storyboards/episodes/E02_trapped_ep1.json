@@ -1,0 +1,827 @@
+{
+  "id": "E02",
+  "series": "trapped",
+  "format": "episode",
+  "title": "30 Days Trapped on Floor 13 — Days 1 to 7 (Stickman Survival Ep. 1)",
+  "hook": "The stairwell door locked from the outside. Then every elevator display froze on 13.",
+  "description": "The stairwell door locked from the outside. Then every elevator display froze on 13.\n\nInventorying supplies, rationing 4 bottles of water, hearing footsteps from the ceiling vent, and discovering scratched day marks.\n\nSeries: 30 Days Trapped: Floor 13\nSubscribe to STICKMAN AFTER DARK (@StickmanAfterDark) for daily Stickman Horror & Survival stories!\n\nChapters:\n00:00 The Dead Elevator\n01:15 Rationing Protocol\n02:50 Footsteps Above the Tiles\n04:30 Previous Tenant's Tally\n06:10 First Blackout\n07:05 Something Slipped Under the Door\n\n#stickmanhorror #stickmansurvival #30daystrapped #scarystoriesanimated #horroranimation #survivalstory",
+  "tags": [
+    "stickman horror",
+    "stickman survival",
+    "30 days trapped",
+    "scary stories animated",
+    "horror animation",
+    "survival story"
+  ],
+  "thumbnail": {
+    "headline": "DAYS 1–7",
+    "subline": "STUCK ON 13",
+    "scene_preset": "apartment",
+    "actor_pose": "flashlight",
+    "threat": "shadow",
+    "accent": "#f59e0b"
+  },
+  "voice": "en-US-GuyNeural",
+  "scenes": [
+    {
+      "id": "sc_01",
+      "duration": 18.8,
+      "hud": "EP 1 • THE DEAD ELEVATOR",
+      "chapter": "The Dead Elevator",
+      "background": "apartment",
+      "lighting": "flicker",
+      "weather": "none",
+      "camera": "zoom_in",
+      "narration": "The stairwell door locked from the outside. Then every elevator display froze on 13.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "water_drip"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_02",
+      "duration": 18.8,
+      "hud": "EP 1 • THE DEAD ELEVATOR",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "emergency",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 1, The Dead Elevator. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "knock"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_03",
+      "duration": 18.8,
+      "hud": "EP 1 • THE DEAD ELEVATOR",
+      "chapter": "",
+      "background": "stairwell",
+      "lighting": "flashlight",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "Chapter 1, The Dead Elevator. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.46
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_04",
+      "duration": 18.8,
+      "hud": "EP 1 • THE DEAD ELEVATOR",
+      "chapter": "",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 1, The Dead Elevator. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.52
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_05",
+      "duration": 18.8,
+      "hud": "EP 1 • RATIONING PROTOCOL",
+      "chapter": "Rationing Protocol",
+      "background": "corridor",
+      "lighting": "emergency",
+      "weather": "none",
+      "camera": "zoom_in",
+      "narration": "Chapter 2, Rationing Protocol. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "knock"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_06",
+      "duration": 18.8,
+      "hud": "EP 1 • RATIONING PROTOCOL",
+      "chapter": "",
+      "background": "stairwell",
+      "lighting": "flashlight",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 2, Rationing Protocol. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_07",
+      "duration": 18.8,
+      "hud": "EP 1 • RATIONING PROTOCOL",
+      "chapter": "",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "Chapter 2, Rationing Protocol. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.46
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_08",
+      "duration": 18.8,
+      "hud": "EP 1 • RATIONING PROTOCOL",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "flicker",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 2, Rationing Protocol. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "riser"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.52
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_09",
+      "duration": 18.8,
+      "hud": "EP 1 • FOOTSTEPS ABOVE THE TILES",
+      "chapter": "Footsteps Above the Tiles",
+      "background": "stairwell",
+      "lighting": "flashlight",
+      "weather": "none",
+      "camera": "zoom_in",
+      "narration": "Chapter 3, Footsteps Above the Tiles. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_10",
+      "duration": 18.8,
+      "hud": "EP 1 • FOOTSTEPS ABOVE THE TILES",
+      "chapter": "",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 3, Footsteps Above the Tiles. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_11",
+      "duration": 18.8,
+      "hud": "EP 1 • FOOTSTEPS ABOVE THE TILES",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "flicker",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "Chapter 3, Footsteps Above the Tiles. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "riser"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "bottle",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_12",
+      "duration": 18.8,
+      "hud": "EP 1 • FOOTSTEPS ABOVE THE TILES",
+      "chapter": "",
+      "background": "apartment",
+      "lighting": "emergency",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 3, Footsteps Above the Tiles. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "radio_static"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "bottle",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_13",
+      "duration": 18.8,
+      "hud": "EP 1 • PREVIOUS TENANT'S TALLY",
+      "chapter": "Previous Tenant's Tally",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "none",
+      "camera": "zoom_in",
+      "narration": "Chapter 4, Previous Tenant's Tally. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_14",
+      "duration": 18.8,
+      "hud": "EP 1 • PREVIOUS TENANT'S TALLY",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "flicker",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 4, Previous Tenant's Tally. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "riser"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_15",
+      "duration": 18.8,
+      "hud": "EP 1 • PREVIOUS TENANT'S TALLY",
+      "chapter": "",
+      "background": "apartment",
+      "lighting": "emergency",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "Chapter 4, Previous Tenant's Tally. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "radio_static"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "bottle",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_16",
+      "duration": 18.8,
+      "hud": "EP 1 • PREVIOUS TENANT'S TALLY",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "flashlight",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 4, Previous Tenant's Tally. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "water_drip"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "bottle",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_17",
+      "duration": 18.8,
+      "hud": "EP 1 • FIRST BLACKOUT",
+      "chapter": "First Blackout",
+      "background": "blackout",
+      "lighting": "flicker",
+      "weather": "none",
+      "camera": "zoom_in",
+      "narration": "Chapter 5, First Blackout. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "riser"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_18",
+      "duration": 18.8,
+      "hud": "EP 1 • FIRST BLACKOUT",
+      "chapter": "",
+      "background": "apartment",
+      "lighting": "emergency",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 5, First Blackout. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "radio_static"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_19",
+      "duration": 18.8,
+      "hud": "EP 1 • FIRST BLACKOUT",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "flashlight",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "Chapter 5, First Blackout. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "water_drip"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "bottle",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_20",
+      "duration": 18.8,
+      "hud": "EP 1 • FIRST BLACKOUT",
+      "chapter": "",
+      "background": "stairwell",
+      "lighting": "pitch_black",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 5, First Blackout. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "knock"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "bottle",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_21",
+      "duration": 18.8,
+      "hud": "EP 1 • SOMETHING SLIPPED UNDER THE DOOR",
+      "chapter": "Something Slipped Under the Door",
+      "background": "apartment",
+      "lighting": "emergency",
+      "weather": "none",
+      "camera": "zoom_in",
+      "narration": "Chapter 6, Something Slipped Under the Door. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "radio_static"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_22",
+      "duration": 18.8,
+      "hud": "EP 1 • SOMETHING SLIPPED UNDER THE DOOR",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "flashlight",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 6, Something Slipped Under the Door. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "water_drip"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_23",
+      "duration": 18.8,
+      "hud": "EP 1 • SOMETHING SLIPPED UNDER THE DOOR",
+      "chapter": "",
+      "background": "stairwell",
+      "lighting": "pitch_black",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "Chapter 6, Something Slipped Under the Door. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "knock"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "bottle",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_24",
+      "duration": 18.8,
+      "hud": "EP 1 • SOMETHING SLIPPED UNDER THE DOOR",
+      "chapter": "",
+      "background": "basement",
+      "lighting": "flicker",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 6, Something Slipped Under the Door. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "bottle",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    }
+  ]
+}

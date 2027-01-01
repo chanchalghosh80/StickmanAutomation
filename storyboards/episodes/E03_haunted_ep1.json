@@ -1,0 +1,827 @@
+{
+  "id": "E03",
+  "series": "haunted",
+  "format": "episode",
+  "title": "I Spent One Night in Blackwood Manor (Stickman Haunted House Ep. 1)",
+  "hook": "Rule one of the house: if the grandfather clock stops, blow out your candle immediately.",
+  "description": "Rule one of the house: if the grandfather clock stops, blow out your candle immediately.\n\nA storm traps the protagonist inside an inherited Victorian manor; discovering handwritten rules nailed inside the hallway closet.\n\nSeries: Haunted House: Blackwood Manor\nSubscribe to STICKMAN AFTER DARK (@StickmanAfterDark) for daily Stickman Horror & Survival stories!\n\nChapters:\n00:00 Locked Inside the Storm\n01:20 The Three Rules\n02:55 The Moving Portrait\n04:20 Clock Stops at 12:07\n05:50 Footsteps in the Attic\n06:50 The Whisper Behind the Wall\n\n#stickmanhorror #stickmansurvival #hauntedhouse #scarystoriesanimated #horroranimation #survivalstory",
+  "tags": [
+    "stickman horror",
+    "stickman survival",
+    "haunted house",
+    "scary stories animated",
+    "horror animation",
+    "survival story"
+  ],
+  "thumbnail": {
+    "headline": "RULE #1",
+    "subline": "LIGHTS OUT",
+    "scene_preset": "mansion",
+    "actor_pose": "flashlight",
+    "threat": "ghost",
+    "accent": "#ef4444"
+  },
+  "voice": "en-GB-RyanNeural",
+  "scenes": [
+    {
+      "id": "sc_01",
+      "duration": 17.9,
+      "hud": "EP 1 • LOCKED INSIDE THE STORM",
+      "chapter": "Locked Inside the Storm",
+      "background": "mansion",
+      "lighting": "candle",
+      "weather": "rain",
+      "camera": "zoom_in",
+      "narration": "Rule one of the house: if the grandfather clock stops, blow out your candle immediately.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "thunder"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_02",
+      "duration": 17.9,
+      "hud": "EP 1 • LOCKED INSIDE THE STORM",
+      "chapter": "",
+      "background": "attic",
+      "lighting": "storm",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 1, Locked Inside the Storm. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_03",
+      "duration": 17.9,
+      "hud": "EP 1 • LOCKED INSIDE THE STORM",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "flicker",
+      "weather": "rain",
+      "camera": "shake_soft",
+      "narration": "Chapter 1, Locked Inside the Storm. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "knock"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.46
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_04",
+      "duration": 17.9,
+      "hud": "EP 1 • LOCKED INSIDE THE STORM",
+      "chapter": "",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 1, Locked Inside the Storm. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.52
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_05",
+      "duration": 17.9,
+      "hud": "EP 1 • THE THREE RULES",
+      "chapter": "The Three Rules",
+      "background": "attic",
+      "lighting": "storm",
+      "weather": "rain",
+      "camera": "zoom_in",
+      "narration": "Chapter 2, The Three Rules. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_06",
+      "duration": 17.9,
+      "hud": "EP 1 • THE THREE RULES",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "flicker",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 2, The Three Rules. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "knock"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_07",
+      "duration": 17.9,
+      "hud": "EP 1 • THE THREE RULES",
+      "chapter": "",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "rain",
+      "camera": "shake_soft",
+      "narration": "Chapter 2, The Three Rules. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.46
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_08",
+      "duration": 17.9,
+      "hud": "EP 1 • THE THREE RULES",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "candle",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 2, The Three Rules. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "scream_sting"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.52
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_09",
+      "duration": 17.9,
+      "hud": "EP 1 • THE MOVING PORTRAIT",
+      "chapter": "The Moving Portrait",
+      "background": "corridor",
+      "lighting": "flicker",
+      "weather": "rain",
+      "camera": "zoom_in",
+      "narration": "Chapter 3, The Moving Portrait. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "knock"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_10",
+      "duration": 17.9,
+      "hud": "EP 1 • THE MOVING PORTRAIT",
+      "chapter": "",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 3, The Moving Portrait. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_11",
+      "duration": 17.9,
+      "hud": "EP 1 • THE MOVING PORTRAIT",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "candle",
+      "weather": "rain",
+      "camera": "shake_soft",
+      "narration": "Chapter 3, The Moving Portrait. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "scream_sting"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_12",
+      "duration": 17.9,
+      "hud": "EP 1 • THE MOVING PORTRAIT",
+      "chapter": "",
+      "background": "mansion",
+      "lighting": "storm",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 3, The Moving Portrait. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "wind_gust"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_13",
+      "duration": 17.9,
+      "hud": "EP 1 • CLOCK STOPS AT 12:07",
+      "chapter": "Clock Stops at 12:07",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "rain",
+      "camera": "zoom_in",
+      "narration": "Chapter 4, Clock Stops at 12:07. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_14",
+      "duration": 17.9,
+      "hud": "EP 1 • CLOCK STOPS AT 12:07",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "candle",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 4, Clock Stops at 12:07. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "scream_sting"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_15",
+      "duration": 17.9,
+      "hud": "EP 1 • CLOCK STOPS AT 12:07",
+      "chapter": "",
+      "background": "mansion",
+      "lighting": "storm",
+      "weather": "rain",
+      "camera": "shake_soft",
+      "narration": "Chapter 4, Clock Stops at 12:07. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "wind_gust"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_16",
+      "duration": 17.9,
+      "hud": "EP 1 • CLOCK STOPS AT 12:07",
+      "chapter": "",
+      "background": "attic",
+      "lighting": "flicker",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 4, Clock Stops at 12:07. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "thunder"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_17",
+      "duration": 17.9,
+      "hud": "EP 1 • FOOTSTEPS IN THE ATTIC",
+      "chapter": "Footsteps in the Attic",
+      "background": "blackout",
+      "lighting": "candle",
+      "weather": "rain",
+      "camera": "zoom_in",
+      "narration": "Chapter 5, Footsteps in the Attic. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "scream_sting"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_18",
+      "duration": 17.9,
+      "hud": "EP 1 • FOOTSTEPS IN THE ATTIC",
+      "chapter": "",
+      "background": "mansion",
+      "lighting": "storm",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 5, Footsteps in the Attic. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "wind_gust"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_19",
+      "duration": 17.9,
+      "hud": "EP 1 • FOOTSTEPS IN THE ATTIC",
+      "chapter": "",
+      "background": "attic",
+      "lighting": "flicker",
+      "weather": "rain",
+      "camera": "shake_soft",
+      "narration": "Chapter 5, Footsteps in the Attic. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "thunder"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_20",
+      "duration": 17.9,
+      "hud": "EP 1 • FOOTSTEPS IN THE ATTIC",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "pitch_black",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 5, Footsteps in the Attic. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_21",
+      "duration": 17.9,
+      "hud": "EP 1 • THE WHISPER BEHIND THE WALL",
+      "chapter": "The Whisper Behind the Wall",
+      "background": "mansion",
+      "lighting": "storm",
+      "weather": "rain",
+      "camera": "zoom_in",
+      "narration": "Chapter 6, The Whisper Behind the Wall. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "wind_gust"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_22",
+      "duration": 17.9,
+      "hud": "EP 1 • THE WHISPER BEHIND THE WALL",
+      "chapter": "",
+      "background": "attic",
+      "lighting": "flicker",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 6, The Whisper Behind the Wall. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "thunder"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_23",
+      "duration": 17.9,
+      "hud": "EP 1 • THE WHISPER BEHIND THE WALL",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "pitch_black",
+      "weather": "rain",
+      "camera": "shake_soft",
+      "narration": "Chapter 6, The Whisper Behind the Wall. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_24",
+      "duration": 17.9,
+      "hud": "EP 1 • THE WHISPER BEHIND THE WALL",
+      "chapter": "",
+      "background": "basement",
+      "lighting": "candle",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 6, The Whisper Behind the Wall. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "knock"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    }
+  ]
+}

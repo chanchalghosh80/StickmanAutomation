@@ -1,0 +1,24 @@
+# Secrets & OAuth tokens (NEVER commit!)
+.env
+.env.*
+!.env.example
+client_secret.json
+token.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Rendered media / large generated outputs
+output/shorts/
+output/episodes/
+*.mp4
+*.wav
+*.mp3
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

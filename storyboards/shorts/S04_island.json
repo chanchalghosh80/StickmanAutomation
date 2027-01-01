@@ -1,0 +1,102 @@
+{
+  "id": "S04",
+  "series": "island",
+  "format": "short",
+  "title": "Never Follow a Green Blinking Light on an Uncharted Island",
+  "hook": "My compass spun backward the moment I stepped off the wet sand.",
+  "description": "Washed ashore with one flare, zero map coordinates, and a green blinking tower deep in the jungle.\n\n#shorts #mysteriousisland #stickmansurvival #horror #mystery",
+  "tags": ["shorts", "mysterious island", "survival shorts", "stickman horror", "uncharted island"],
+  "thumbnail": {
+    "headline": "NO MAP",
+    "subline": "IT'S A LURE",
+    "scene_preset": "beach",
+    "actor_pose": "flashlight",
+    "threat": "shadow",
+    "accent": "#38bdf8"
+  },
+  "voice": "en-US-AndrewNeural",
+  "scenes": [
+    {
+      "id": "sc_01",
+      "duration": 6.5,
+      "hud": "LAT: 00.00 • LON: ???",
+      "background": "beach",
+      "lighting": "moonlight",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "My compass spun backward the moment I woke up on black sand. This island isn't printed on any map.",
+      "caption_style": "kinetic",
+      "sfx": ["wind_gust", "radio_static"],
+      "actors": [
+        {"id": "hero", "type": "human", "x": 0.30, "y": 0.69, "scale": 1.14, "facing": "right", "pose": "walk", "item": "radio", "expression": "scared", "move_to_x": 0.44}
+      ],
+      "props": [{"type": "radio_tower", "x": 0.80, "y": 0.69, "scale": 1.0}]
+    },
+    {
+      "id": "sc_02",
+      "duration": 6.8,
+      "hud": "SIGNAL DETECTED",
+      "background": "jungle",
+      "lighting": "flashlight",
+      "weather": "spores",
+      "camera": "zoom_in",
+      "narration": "Through the trees, a rusted radio tower blinked green. Every forty seconds, it broadcast a single scream.",
+      "caption_style": "warning",
+      "sfx": ["radio_static", "riser"],
+      "actors": [
+        {"id": "hero", "type": "human", "x": 0.36, "y": 0.69, "scale": 1.15, "facing": "right", "pose": "flashlight", "item": "flashlight", "expression": "shock"}
+      ],
+      "props": [{"type": "signpost", "x": 0.72, "y": 0.69, "label": "STOP"}]
+    },
+    {
+      "id": "sc_03",
+      "duration": 6.8,
+      "hud": "TIDE RISING",
+      "background": "cliff",
+      "lighting": "storm",
+      "weather": "rain",
+      "camera": "shake_soft",
+      "narration": "The concrete bunker had four heavy locks—and every single one was bolted from the outside.",
+      "caption_style": "kinetic",
+      "sfx": ["thunder", "knock"],
+      "actors": [
+        {"id": "hero", "type": "human", "x": 0.40, "y": 0.69, "scale": 1.15, "facing": "right", "pose": "point", "item": "spear", "expression": "scared"},
+        {"id": "shadow_1", "type": "shadow", "x": 0.82, "y": 0.69, "scale": 1.35, "facing": "left", "pose": "idle"}
+      ],
+      "props": [{"type": "door", "x": 0.66, "y": 0.69, "label": "HATCH"}]
+    },
+    {
+      "id": "sc_04",
+      "duration": 7.0,
+      "hud": "EMPTY BOATS: 12",
+      "background": "shelter",
+      "lighting": "candle",
+      "weather": "spores",
+      "camera": "shake_hard",
+      "narration": "My campfire lit up the shoreline. Something tall stepped out of the fog—carrying a rescue flare.",
+      "caption_style": "warning",
+      "sfx": ["scream_sting", "heartbeat"],
+      "actors": [
+        {"id": "hero", "type": "human", "x": 0.28, "y": 0.69, "scale": 1.16, "facing": "right", "pose": "panic", "item": "spear", "expression": "shock"},
+        {"id": "shadow_1", "type": "shadow", "x": 0.74, "y": 0.69, "scale": 1.48, "facing": "left", "pose": "walk", "move_to_x": 0.56}
+      ],
+      "props": [{"type": "campfire", "x": 0.48, "y": 0.69}]
+    },
+    {
+      "id": "sc_05",
+      "duration": 6.0,
+      "hud": "ZERO COORDINATES",
+      "background": "beach",
+      "lighting": "sunrise",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Would you open the hatch or swim for the reef? Full episode of Zero Coordinates drops this week.",
+      "caption_style": "kinetic",
+      "sfx": ["wind_gust"],
+      "actors": [
+        {"id": "hero", "type": "human", "x": 0.50, "y": 0.69, "scale": 1.18, "facing": "right", "pose": "idle", "item": "radio", "expression": "scared"}
+      ],
+      "props": []
+    }
+  ]
+}

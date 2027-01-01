@@ -1,0 +1,827 @@
+{
+  "id": "E09",
+  "series": "zombie",
+  "format": "episode",
+  "title": "The Night the Horde Found Our Safe House (Ep. 3)",
+  "hook": "Rook swore the basement door was welded shut. He forgot about the drainage tunnel.",
+  "description": "Rook swore the basement door was welded shut. He forgot about the drainage tunnel.\n\nOvernight siege beneath the hospital; generators die and the team has to fight through pitch darkness to reach an ambulance.\n\nSeries: Zombie Apocalypse: Dead Signal\nSubscribe to STICKMAN AFTER DARK (@StickmanAfterDark) for daily Stickman Horror & Survival stories!\n\nChapters:\n00:00 Power Failure\n01:30 The Drainage Grate\n03:15 Flashlight Duel in the Ward\n05:05 Rook's Secret\n07:00 Garage Escape\n08:10 Headlights in the Fog\n\n#stickmanhorror #stickmansurvival #zombieapocalypse #scarystoriesanimated #horroranimation #survivalstory",
+  "tags": [
+    "stickman horror",
+    "stickman survival",
+    "zombie apocalypse",
+    "scary stories animated",
+    "horror animation",
+    "survival story"
+  ],
+  "thumbnail": {
+    "headline": "BREACHED",
+    "subline": "NO WAY OUT",
+    "scene_preset": "street",
+    "actor_pose": "flashlight",
+    "threat": "zombie",
+    "accent": "#84cc16"
+  },
+  "voice": "en-US-ChristopherNeural",
+  "scenes": [
+    {
+      "id": "sc_01",
+      "duration": 21.2,
+      "hud": "EP 3 • POWER FAILURE",
+      "chapter": "Power Failure",
+      "background": "street",
+      "lighting": "flashlight",
+      "weather": "ash",
+      "camera": "zoom_in",
+      "narration": "Rook swore the basement door was welded shut. He forgot about the drainage tunnel.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "siren"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "flashlight",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_02",
+      "duration": 21.2,
+      "hud": "EP 3 • POWER FAILURE",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "emergency",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 1, Power Failure. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "zombie_groan"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "flashlight",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_03",
+      "duration": 21.2,
+      "hud": "EP 3 • POWER FAILURE",
+      "chapter": "",
+      "background": "apartment",
+      "lighting": "flicker",
+      "weather": "ash",
+      "camera": "shake_soft",
+      "narration": "Chapter 1, Power Failure. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "flashlight",
+          "expression": "scared",
+          "move_to_x": 0.46
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_04",
+      "duration": 21.2,
+      "hud": "EP 3 • POWER FAILURE",
+      "chapter": "",
+      "background": "stairwell",
+      "lighting": "moonlight",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 1, Power Failure. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "footsteps"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "flashlight",
+          "expression": "scared",
+          "move_to_x": 0.52
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_05",
+      "duration": 21.2,
+      "hud": "EP 3 • THE DRAINAGE GRATE",
+      "chapter": "The Drainage Grate",
+      "background": "corridor",
+      "lighting": "emergency",
+      "weather": "ash",
+      "camera": "zoom_in",
+      "narration": "Chapter 2, The Drainage Grate. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "zombie_groan"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "flashlight",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_06",
+      "duration": 21.2,
+      "hud": "EP 3 • THE DRAINAGE GRATE",
+      "chapter": "",
+      "background": "apartment",
+      "lighting": "flicker",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 2, The Drainage Grate. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "flashlight",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_07",
+      "duration": 21.2,
+      "hud": "EP 3 • THE DRAINAGE GRATE",
+      "chapter": "",
+      "background": "stairwell",
+      "lighting": "moonlight",
+      "weather": "ash",
+      "camera": "shake_soft",
+      "narration": "Chapter 2, The Drainage Grate. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "footsteps"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "flashlight",
+          "expression": "scared",
+          "move_to_x": 0.46
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_08",
+      "duration": 21.2,
+      "hud": "EP 3 • THE DRAINAGE GRATE",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "flashlight",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 2, The Drainage Grate. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "bang"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "flashlight",
+          "expression": "scared",
+          "move_to_x": 0.52
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_09",
+      "duration": 21.2,
+      "hud": "EP 3 • FLASHLIGHT DUEL IN THE WARD",
+      "chapter": "Flashlight Duel in the Ward",
+      "background": "apartment",
+      "lighting": "flicker",
+      "weather": "ash",
+      "camera": "zoom_in",
+      "narration": "Chapter 3, Flashlight Duel in the Ward. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "flashlight",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_10",
+      "duration": 21.2,
+      "hud": "EP 3 • FLASHLIGHT DUEL IN THE WARD",
+      "chapter": "",
+      "background": "stairwell",
+      "lighting": "moonlight",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 3, Flashlight Duel in the Ward. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "footsteps"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "flashlight",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_11",
+      "duration": 21.2,
+      "hud": "EP 3 • FLASHLIGHT DUEL IN THE WARD",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "flashlight",
+      "weather": "ash",
+      "camera": "shake_soft",
+      "narration": "Chapter 3, Flashlight Duel in the Ward. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "bang"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "flashlight",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "zombie",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "shamble",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_12",
+      "duration": 21.2,
+      "hud": "EP 3 • FLASHLIGHT DUEL IN THE WARD",
+      "chapter": "",
+      "background": "street",
+      "lighting": "emergency",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 3, Flashlight Duel in the Ward. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "radio_static"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "flashlight",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "zombie",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "shamble",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_13",
+      "duration": 21.2,
+      "hud": "EP 3 • ROOK'S SECRET",
+      "chapter": "Rook's Secret",
+      "background": "stairwell",
+      "lighting": "moonlight",
+      "weather": "ash",
+      "camera": "zoom_in",
+      "narration": "Chapter 4, Rook's Secret. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "footsteps"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "flashlight",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_14",
+      "duration": 21.2,
+      "hud": "EP 3 • ROOK'S SECRET",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "flashlight",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 4, Rook's Secret. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "bang"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "flashlight",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_15",
+      "duration": 21.2,
+      "hud": "EP 3 • ROOK'S SECRET",
+      "chapter": "",
+      "background": "street",
+      "lighting": "emergency",
+      "weather": "ash",
+      "camera": "shake_soft",
+      "narration": "Chapter 4, Rook's Secret. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "radio_static"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "flashlight",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "zombie",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "shamble",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_16",
+      "duration": 21.2,
+      "hud": "EP 3 • ROOK'S SECRET",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "flicker",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 4, Rook's Secret. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "siren"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "flashlight",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "zombie",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "shamble",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_17",
+      "duration": 21.2,
+      "hud": "EP 3 • GARAGE ESCAPE",
+      "chapter": "Garage Escape",
+      "background": "blackout",
+      "lighting": "flashlight",
+      "weather": "ash",
+      "camera": "zoom_in",
+      "narration": "Chapter 5, Garage Escape. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "bang"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "flashlight",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_18",
+      "duration": 21.2,
+      "hud": "EP 3 • GARAGE ESCAPE",
+      "chapter": "",
+      "background": "street",
+      "lighting": "emergency",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 5, Garage Escape. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "radio_static"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "flashlight",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_19",
+      "duration": 21.2,
+      "hud": "EP 3 • GARAGE ESCAPE",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "flicker",
+      "weather": "ash",
+      "camera": "shake_soft",
+      "narration": "Chapter 5, Garage Escape. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "siren"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "flashlight",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "zombie",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "shamble",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_20",
+      "duration": 21.2,
+      "hud": "EP 3 • GARAGE ESCAPE",
+      "chapter": "",
+      "background": "apartment",
+      "lighting": "moonlight",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 5, Garage Escape. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "zombie_groan"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "flashlight",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "zombie",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "shamble",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_21",
+      "duration": 21.2,
+      "hud": "EP 3 • HEADLIGHTS IN THE FOG",
+      "chapter": "Headlights in the Fog",
+      "background": "street",
+      "lighting": "emergency",
+      "weather": "ash",
+      "camera": "zoom_in",
+      "narration": "Chapter 6, Headlights in the Fog. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "radio_static"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "flashlight",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_22",
+      "duration": 21.2,
+      "hud": "EP 3 • HEADLIGHTS IN THE FOG",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "flicker",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 6, Headlights in the Fog. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "siren"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "flashlight",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_23",
+      "duration": 21.2,
+      "hud": "EP 3 • HEADLIGHTS IN THE FOG",
+      "chapter": "",
+      "background": "apartment",
+      "lighting": "moonlight",
+      "weather": "ash",
+      "camera": "shake_soft",
+      "narration": "Chapter 6, Headlights in the Fog. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "zombie_groan"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "flashlight",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "zombie",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "shamble",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_24",
+      "duration": 21.2,
+      "hud": "EP 3 • HEADLIGHTS IN THE FOG",
+      "chapter": "",
+      "background": "stairwell",
+      "lighting": "flashlight",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 6, Headlights in the Fog. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "flashlight",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "zombie",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "shamble",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    }
+  ]
+}

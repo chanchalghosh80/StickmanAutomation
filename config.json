@@ -1,0 +1,114 @@
+{
+  "channel": {
+    "name": "STICKMAN AFTER DARK",
+    "handle": "@StickmanAfterDark",
+    "tagline": "Every noise is a warning. Every choice is survival.",
+    "default_language": "en",
+    "category_id": "24",
+    "privacy_status": "private",
+    "default_upload_timezone": "Asia/Kolkata",
+    "default_short_time": "19:00",
+    "default_episode_time": "18:00"
+  },
+  "schedule": {
+    "start_date": "2027-01-01",
+    "total_days": 60,
+    "short_every_n_days": 1,
+    "episode_every_n_days": 2,
+    "episode_start_day": 1
+  },
+  "series": {
+    "zombie": {
+      "code": "ZMB",
+      "name": "Zombie Apocalypse: Dead Signal",
+      "short_label": "ZOMBIE APOCALYPSE",
+      "accent": "#84cc16",
+      "bg_top": "#0b110d",
+      "bg_bottom": "#19261b",
+      "fog_color": [74, 110, 62],
+      "voice": "en-US-ChristopherNeural",
+      "voice_rate": "-4%",
+      "voice_pitch": "-4Hz",
+      "mood": "tense_apocalypse"
+    },
+    "trapped": {
+      "code": "TRP",
+      "name": "30 Days Trapped: Floor 13",
+      "short_label": "30 DAYS TRAPPED",
+      "accent": "#f59e0b",
+      "bg_top": "#0d0d12",
+      "bg_bottom": "#1c1c26",
+      "fog_color": [90, 92, 115],
+      "voice": "en-US-GuyNeural",
+      "voice_rate": "-2%",
+      "voice_pitch": "-2Hz",
+      "mood": "claustrophobic"
+    },
+    "haunted": {
+      "code": "HNT",
+      "name": "Haunted House: Blackwood Manor",
+      "short_label": "HAUNTED HOUSE",
+      "accent": "#ef4444",
+      "bg_top": "#0b070b",
+      "bg_bottom": "#211018",
+      "fog_color": [110, 58, 72],
+      "voice": "en-GB-RyanNeural",
+      "voice_rate": "-8%",
+      "voice_pitch": "-6Hz",
+      "mood": "gothic_horror"
+    },
+    "island": {
+      "code": "ISL",
+      "name": "Mysterious Island: Zero Coordinates",
+      "short_label": "MYSTERIOUS ISLAND",
+      "accent": "#38bdf8",
+      "bg_top": "#061018",
+      "bg_bottom": "#0e222e",
+      "fog_color": [58, 108, 130],
+      "voice": "en-US-AndrewNeural",
+      "voice_rate": "-5%",
+      "voice_pitch": "-3Hz",
+      "mood": "eerie_mystery"
+    }
+  },
+  "render": {
+    "short": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "crf": 21,
+      "preset": "veryfast",
+      "target_min_sec": 30,
+      "target_max_sec": 60
+    },
+    "episode": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "crf": 22,
+      "preset": "veryfast",
+      "target_min_sec": 300,
+      "target_max_sec": 600
+    },
+    "preview_scale": 0.5,
+    "audio_sample_rate": 44100,
+    "bgm_volume_db": -18.0,
+    "sfx_volume_db": -8.0,
+    "voice_volume_db": 0.0,
+    "enable_vignette": true,
+    "enable_film_grain": true
+  },
+  "tts": {
+    "provider": "auto",
+    "fallback_order": ["edge-tts", "sapi", "silent"],
+    "default_voice": "en-US-ChristopherNeural",
+    "edge_timeout_sec": 20
+  },
+  "paths": {
+    "schedule_dir": "schedule",
+    "storyboards_dir": "storyboards",
+    "output_dir": "output",
+    "dashboard_dir": "dashboard",
+    "assets_dir": "assets"
+  }
+}

@@ -1,0 +1,994 @@
+{
+  "id": "E01",
+  "series": "zombie",
+  "format": "episode",
+  "title": "I Survived Day 1 of the Zombie Outbreak (Stickman Horror Ep. 1)",
+  "hook": "The emergency broadcast stopped mid-sentence—and then the sirens turned into screaming.",
+  "description": "The emergency broadcast stopped mid-sentence—and then the sirens turned into screaming.\n\nOutbreak erupts at 2:14 AM; protagonist escapes the apartment block using a flickering flashlight and locks down a corner bodega.\n\nSeries: Zombie Apocalypse: Dead Signal\nSubscribe to STICKMAN AFTER DARK (@StickmanAfterDark) for daily Stickman Horror & Survival stories!\n\nChapters:\n00:00 The Dead Broadcast\n01:10 Street Chaos\n02:45 First Infected Encounter\n04:30 Trapped in the Alley\n05:55 The Corner Store Barricade\n06:40 The Knock on the Metal Shutter\n\n#stickmanhorror #stickmansurvival #zombieapocalypse #scarystoriesanimated #horroranimation #survivalstory",
+  "tags": [
+    "stickman horror",
+    "stickman survival",
+    "zombie apocalypse",
+    "scary stories animated",
+    "horror animation",
+    "survival story"
+  ],
+  "thumbnail": {
+    "headline": "DAY 1",
+    "subline": "DON'T MAKE A SOUND",
+    "scene_preset": "street",
+    "actor_pose": "flashlight",
+    "threat": "zombie",
+    "accent": "#84cc16"
+  },
+  "voice": "en-US-ChristopherNeural",
+  "script_source": "gemini",
+  "scenes": [
+    {
+      "id": "sc_01",
+      "duration": 25.5,
+      "hud": "DAY 1 - 02:14 AM",
+      "chapter": "The Dead Broadcast",
+      "background": "apartment",
+      "lighting": "emergency",
+      "weather": "none",
+      "camera": "static",
+      "narration": "The emergency broadcast stopped mid-sentence—and then the sirens turned into screaming. I stared at the dusty radio on my nightstand as the harsh red alarm light pulsed against the peeling wallpaper. My heart slammed against my ribs like a trapped bird. Static hissed, followed by wet, heavy thuds echoing from the hallway outside my flimsy bedroom door.",
+      "caption_style": "warning",
+      "sfx": [
+        "radio_static",
+        "siren",
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "player",
+          "type": "human",
+          "x": 0.5,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "left",
+          "pose": "panic",
+          "item": "radio",
+          "expression": "shock"
+        }
+      ],
+      "props": [
+        {
+          "type": "radio",
+          "x": 0.5,
+          "y": 0.75,
+          "label": "Emergency Broadcast"
+        }
+      ]
+    },
+    {
+      "id": "sc_02",
+      "duration": 22.9,
+      "hud": "APARTMENT - 02:16 AM",
+      "chapter": "",
+      "background": "apartment",
+      "lighting": "flicker",
+      "weather": "none",
+      "camera": "zoom_in",
+      "narration": "I grabbed my heavy steel flashlight and jammed a fresh pair of batteries into the casing. The overhead bulb flickered violently before dying completely, plunging the studio apartment into suffocating darkness. Outside my window, orange fire glow licked across the brickwork, casting long, twisting shadows that danced mockingly across the floorboards.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "riser",
+        "match_strike"
+      ],
+      "actors": [
+        {
+          "id": "player",
+          "type": "human",
+          "x": 0.4,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "flashlight",
+          "expression": "scared"
+        }
+      ],
+      "props": [
+        {
+          "type": "window",
+          "x": 0.8,
+          "y": 0.6,
+          "label": "Street Fire"
+        }
+      ]
+    },
+    {
+      "id": "sc_03",
+      "duration": 24.6,
+      "hud": "HALLWAY - 02:19 AM",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "flashlight",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "Cracking my apartment door open an inch, the scent hit me first—copper, iron, and rotting garbage. My flashlight beam cut through the powdery dust motes swirling in the stagnant air. Down the carpeted corridor, apartment 404 was wide open, its door splintered cleanly down the frame as if an axe had smashed it to splinters.",
+      "caption_style": "whisper",
+      "sfx": [
+        "door_creak",
+        "wind_gust"
+      ],
+      "actors": [
+        {
+          "id": "player",
+          "type": "human",
+          "x": 0.2,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "flashlight",
+          "expression": "scared"
+        }
+      ],
+      "props": [
+        {
+          "type": "door",
+          "x": 0.7,
+          "y": 0.7,
+          "label": "Room 404"
+        }
+      ]
+    },
+    {
+      "id": "sc_04",
+      "duration": 25.9,
+      "hud": "STAIRWELL - 02:22 AM",
+      "chapter": "Street Chaos",
+      "background": "stairwell",
+      "lighting": "flicker",
+      "weather": "none",
+      "camera": "pan_left",
+      "narration": "I took the concrete stairs three at a time, my rubber-soled sneakers slapping loudly against the damp steps. Somewhere above me, a woman shrieked a name before being abruptly cut off by a wet, gargling choke. I didn't look up. I gripped the cold steel railing and forced my burning lungs to keep inhaling the foul, stale air.",
+      "caption_style": "typewriter",
+      "sfx": [
+        "footsteps",
+        "scream_sting"
+      ],
+      "actors": [
+        {
+          "id": "player",
+          "type": "human",
+          "x": 0.6,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "left",
+          "pose": "run",
+          "item": "flashlight",
+          "expression": "scared",
+          "move_to_x": 0.3
+        }
+      ],
+      "props": [
+        {
+          "type": "railing",
+          "x": 0.5,
+          "y": 0.8,
+          "label": "Stairwell"
+        }
+      ]
+    },
+    {
+      "id": "sc_05",
+      "duration": 23.3,
+      "hud": "STREET - 02:26 AM",
+      "chapter": "",
+      "background": "street",
+      "lighting": "emergency",
+      "weather": "ash",
+      "camera": "shake_hard",
+      "narration": "Pushing through the heavy glass lobby doors, I burst out onto Fourth Avenue into absolute pandemonium. Abandoned sedans choked the asphalt with their hazard lights blinking rhythmically in the smoke. Gray ash drifted down from the sky like macabre snowflakes, settling on the hoods of burning police cruisers that sat completely deserted.",
+      "caption_style": "warning",
+      "sfx": [
+        "siren",
+        "thunder"
+      ],
+      "actors": [
+        {
+          "id": "player",
+          "type": "human",
+          "x": 0.25,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "right",
+          "pose": "panic",
+          "item": "flashlight",
+          "expression": "shock"
+        }
+      ],
+      "props": [
+        {
+          "type": "car",
+          "x": 0.7,
+          "y": 0.8,
+          "label": "Burning Sedan"
+        }
+      ]
+    },
+    {
+      "id": "sc_06",
+      "duration": 22.9,
+      "hud": "STREET - 02:29 AM",
+      "chapter": "",
+      "background": "street",
+      "lighting": "flicker",
+      "weather": "ash",
+      "camera": "pan_right",
+      "narration": "A overturned delivery truck blocked the intersection, its cargo doors blown wide open and spilling cardboard boxes across the tarmac. Car alarms shrieked in a chaotic, overlapping symphony of panic. I crouched behind a rusted dumpster, scanning the gloom for any sign of movement among the burning wrecks and discarded debris.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "wind_gust"
+      ],
+      "actors": [
+        {
+          "id": "player",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "flashlight",
+          "expression": "scared"
+        }
+      ],
+      "props": [
+        {
+          "type": "dumpster",
+          "x": 0.65,
+          "y": 0.8,
+          "label": "Cover"
+        }
+      ]
+    },
+    {
+      "id": "sc_07",
+      "duration": 23.8,
+      "hud": "STREET - 02:33 AM",
+      "chapter": "",
+      "background": "street",
+      "lighting": "moonlight",
+      "weather": "ash",
+      "camera": "zoom_out",
+      "narration": "The entire neighborhood looked like a war zone after a bombing raid. Storefront glass was smashed into glittering carpets of shards, and cash registers had been ripped from their mounts and tossed into the gutters. Not a single living soul was visible—only the creeping realization that everyone else had either fled or died.",
+      "caption_style": "whisper",
+      "sfx": [
+        "glass_break",
+        "footsteps"
+      ],
+      "actors": [
+        {
+          "id": "player",
+          "type": "human",
+          "x": 0.5,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "left",
+          "pose": "idle",
+          "item": "flashlight",
+          "expression": "scared"
+        }
+      ],
+      "props": [
+        {
+          "type": "storefront",
+          "x": 0.8,
+          "y": 0.7,
+          "label": "Smashed Window"
+        }
+      ]
+    },
+    {
+      "id": "sc_08",
+      "duration": 22.9,
+      "hud": "AVENUE - 02:37 AM",
+      "chapter": "First Infected Encounter",
+      "background": "street",
+      "lighting": "flashlight",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "Then I saw it standing motionless beneath the flickering amber glow of a broken streetlamp. A man in a torn business suit, his head tilted at an impossible, unnatural ninety-degree angle. Black venous cords bulged violently across his pale neck, pulsing with a dark, sludge-like rhythm that made my stomach churn.",
+      "caption_style": "warning",
+      "sfx": [
+        "zombie_groan",
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "player",
+          "type": "human",
+          "x": 0.2,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "flashlight",
+          "expression": "shock"
+        },
+        {
+          "id": "zombie_1",
+          "type": "zombie",
+          "x": 0.75,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "left",
+          "pose": "shamble",
+          "item": "none",
+          "expression": "dead"
+        }
+      ],
+      "props": [
+        {
+          "type": "pole",
+          "x": 0.75,
+          "y": 0.7,
+          "label": "Streetlamp"
+        }
+      ]
+    },
+    {
+      "id": "sc_09",
+      "duration": 23.8,
+      "hud": "AVENUE - 02:39 AM",
+      "chapter": "",
+      "background": "street",
+      "lighting": "flashlight",
+      "weather": "none",
+      "camera": "zoom_in",
+      "narration": "I held my breath, praying the beam of my flashlight wouldn't betray my hiding spot. The creature dragged its right leg in a sickening scrape against the asphalt, leaving a dark smear in its wake. It raised its snout to the air, sniffing deeply like a hound catching the scent of fresh meat.",
+      "caption_style": "whisper",
+      "sfx": [
+        "wind_gust"
+      ],
+      "actors": [
+        {
+          "id": "player",
+          "type": "human",
+          "x": 0.2,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "flashlight",
+          "expression": "scared"
+        },
+        {
+          "id": "zombie_1",
+          "type": "zombie",
+          "x": 0.6,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "left",
+          "pose": "shamble",
+          "item": "none",
+          "expression": "dead",
+          "move_to_x": 0.45
+        }
+      ],
+      "props": [
+        {
+          "type": "debris",
+          "x": 0.4,
+          "y": 0.85,
+          "label": "Trash"
+        }
+      ]
+    },
+    {
+      "id": "sc_10",
+      "duration": 21.0,
+      "hud": "AVENUE - 02:42 AM",
+      "chapter": "",
+      "background": "street",
+      "lighting": "flashlight",
+      "weather": "none",
+      "camera": "shake_hard",
+      "narration": "Its milky, cataract-ridden eyes suddenly locked directly onto mine. A low, rattling growl vibrated from deep within its chest cavity, instantly shattering the nocturnal silence. Before I could even blink, the shambling figure broke into a vicious, bone-cracking sprint straight toward me.",
+      "caption_style": "warning",
+      "sfx": [
+        "zombie_groan",
+        "scream_sting"
+      ],
+      "actors": [
+        {
+          "id": "player",
+          "type": "human",
+          "x": 0.2,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "right",
+          "pose": "panic",
+          "item": "flashlight",
+          "expression": "shock"
+        },
+        {
+          "id": "zombie_1",
+          "type": "zombie",
+          "x": 0.5,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "left",
+          "pose": "run",
+          "item": "none",
+          "expression": "dead",
+          "move_to_x": 0.35
+        }
+      ],
+      "props": [
+        {
+          "type": "sign",
+          "x": 0.5,
+          "y": 0.6,
+          "label": "Store Sign"
+        }
+      ]
+    },
+    {
+      "id": "sc_11",
+      "duration": 21.5,
+      "hud": "ALLEYWAY - 02:46 AM",
+      "chapter": "Trapped in the Alley",
+      "background": "street",
+      "lighting": "pitch_black",
+      "weather": "none",
+      "camera": "shake_hard",
+      "narration": "Panic took the wheel. I bolted sideways, diving headfirst into a narrow, suffocating brick alleyway between two towering apartment complexes. My flashlight beam bounced wildly off slimy green dumpsters and rusted fire escape ladders. Heavy footsteps pounded right behind me, wet and relentless.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "footsteps",
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "player",
+          "type": "human",
+          "x": 0.6,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "left",
+          "pose": "run",
+          "item": "flashlight",
+          "expression": "scared",
+          "move_to_x": 0.3
+        },
+        {
+          "id": "zombie_1",
+          "type": "zombie",
+          "x": 0.8,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "left",
+          "pose": "run",
+          "item": "none",
+          "expression": "dead",
+          "move_to_x": 0.5
+        }
+      ],
+      "props": [
+        {
+          "type": "ladder",
+          "x": 0.4,
+          "y": 0.6,
+          "label": "Fire Escape"
+        }
+      ]
+    },
+    {
+      "id": "sc_12",
+      "duration": 21.6,
+      "hud": "ALLEYWAY - 02:49 AM",
+      "chapter": "",
+      "background": "street",
+      "lighting": "flashlight",
+      "weather": "none",
+      "camera": "static",
+      "narration": "I skidded to a dead halt, my boots slamming against solid brick. Dead end. The alley terminated in a towering twelve-foot brick wall topped with jagged rusted razor wire. My breath came in ragged, hyperventilating gasps as I spun around to face the dark mouth of the alley.",
+      "caption_style": "warning",
+      "sfx": [
+        "riser"
+      ],
+      "actors": [
+        {
+          "id": "player",
+          "type": "human",
+          "x": 0.8,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "left",
+          "pose": "panic",
+          "item": "flashlight",
+          "expression": "shock"
+        }
+      ],
+      "props": [
+        {
+          "type": "wall",
+          "x": 0.9,
+          "y": 0.7,
+          "label": "Brick Wall"
+        }
+      ]
+    },
+    {
+      "id": "sc_13",
+      "duration": 21.0,
+      "hud": "ALLEYWAY - 02:52 AM",
+      "chapter": "",
+      "background": "street",
+      "lighting": "flashlight",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "Two more infected shuffled out from the shadows of the main street, cutting off my only escape route. Their jaws hung open, dripping thick, blackish saliva onto the filthy concrete. I gripped a heavy glass soda bottle from a recycling crate, my knuckles turning completely white.",
+      "caption_style": "whisper",
+      "sfx": [
+        "zombie_groan",
+        "glass_break"
+      ],
+      "actors": [
+        {
+          "id": "player",
+          "type": "human",
+          "x": 0.7,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "left",
+          "pose": "crouch",
+          "item": "bottle",
+          "expression": "angry"
+        },
+        {
+          "id": "zombie_1",
+          "type": "zombie",
+          "x": 0.2,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "right",
+          "pose": "shamble",
+          "item": "none",
+          "expression": "dead"
+        }
+      ],
+      "props": [
+        {
+          "type": "crate",
+          "x": 0.3,
+          "y": 0.8,
+          "label": "Crate"
+        }
+      ]
+    },
+    {
+      "id": "sc_14",
+      "duration": 22.9,
+      "hud": "ALLEYWAY - 02:55 AM",
+      "chapter": "",
+      "background": "street",
+      "lighting": "flashlight",
+      "weather": "none",
+      "camera": "shake_hard",
+      "narration": "I hurled the glass bottle hard against the brick wall to my left. It shattered into a thousand glittering shards with a deafening crash, drawing the creatures toward the noise. In that split-second distraction, I leaped up, grabbed the lowest rung of the rusted fire escape ladder, and hauled myself upward.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "glass_break",
+        "zombie_groan"
+      ],
+      "actors": [
+        {
+          "id": "player",
+          "type": "human",
+          "x": 0.4,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "right",
+          "pose": "climb",
+          "item": "none",
+          "expression": "scared",
+          "move_to_x": 0.5
+        },
+        {
+          "id": "zombie_1",
+          "type": "zombie",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "right",
+          "pose": "shamble",
+          "item": "none",
+          "expression": "dead"
+        }
+      ],
+      "props": [
+        {
+          "type": "ladder",
+          "x": 0.5,
+          "y": 0.6,
+          "label": "Ladder"
+        }
+      ]
+    },
+    {
+      "id": "sc_15",
+      "duration": 21.0,
+      "hud": "FIRE ESCAPE - 02:59 AM",
+      "chapter": "",
+      "background": "apartment",
+      "lighting": "moonlight",
+      "weather": "none",
+      "camera": "zoom_in",
+      "narration": "Claws scraped violently against the metal rungs just inches below my boots as I scrambled up to the second-floor landing. Panting heavily, I kicked outward with my heel, catching the lead infected squarely in the jaw and sending it tumbling backward onto the pavement below.",
+      "caption_style": "typewriter",
+      "sfx": [
+        "bang",
+        "scream_sting"
+      ],
+      "actors": [
+        {
+          "id": "player",
+          "type": "human",
+          "x": 0.5,
+          "y": 0.6,
+          "scale": 1.0,
+          "facing": "right",
+          "pose": "fight",
+          "item": "none",
+          "expression": "angry"
+        },
+        {
+          "id": "zombie_1",
+          "type": "zombie",
+          "x": 0.5,
+          "y": 0.85,
+          "scale": 1.0,
+          "facing": "right",
+          "pose": "fall",
+          "item": "none",
+          "expression": "dead"
+        }
+      ],
+      "props": [
+        {
+          "type": "platform",
+          "x": 0.5,
+          "y": 0.65,
+          "label": "Landing"
+        }
+      ]
+    },
+    {
+      "id": "sc_16",
+      "duration": 20.5,
+      "hud": "ROOFTOPS - 03:04 AM",
+      "chapter": "",
+      "background": "street",
+      "lighting": "moonlight",
+      "weather": "ash",
+      "camera": "zoom_out",
+      "narration": "Scrambling over the parapet wall, I crossed the flat gravel roof of a low-rise commercial block. Below me on the opposite side, the neon sign of 'Sam's Corner Bodega' flickered with a comforting, electric buzz. Its reinforced steel roll-down security shutter was half-open.",
+      "caption_style": "whisper",
+      "sfx": [
+        "wind_gust",
+        "radio_static"
+      ],
+      "actors": [
+        {
+          "id": "player",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "right",
+          "pose": "run",
+          "item": "flashlight",
+          "expression": "scared",
+          "move_to_x": 0.7
+        }
+      ],
+      "props": [
+        {
+          "type": "sign",
+          "x": 0.7,
+          "y": 0.6,
+          "label": "Bodega Sign"
+        }
+      ]
+    },
+    {
+      "id": "sc_17",
+      "duration": 21.2,
+      "hud": "BODEGA - 03:10 AM",
+      "chapter": "The Corner Store Barricade",
+      "background": "apartment",
+      "lighting": "flicker",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "I slid beneath the heavy metal shutter, rolling across the dusty linoleum floor inside the convenience store. The air smelled of stale candy, spilled soda, and copper cleaning fluid. I immediately hauled a heavy wooden display rack across the entrance, jamming it firmly beneath the steel lip.",
+      "caption_style": "warning",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "player",
+          "type": "human",
+          "x": 0.4,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "left",
+          "pose": "barricade",
+          "item": "flashlight",
+          "expression": "scared"
+        }
+      ],
+      "props": [
+        {
+          "type": "shelf",
+          "x": 0.2,
+          "y": 0.75,
+          "label": "Barricade"
+        }
+      ]
+    },
+    {
+      "id": "sc_18",
+      "duration": 21.5,
+      "hud": "BODEGA - 03:14 AM",
+      "chapter": "",
+      "background": "apartment",
+      "lighting": "emergency",
+      "weather": "none",
+      "camera": "static",
+      "narration": "Checking the perimeter, I found the store's backup generator humming quietly in the back corner, powering a single fluorescent ceiling tube that flickered overhead. Aisles of canned goods, bottled water, and medical supplies stretched out before me—a veritable goldmine for long-term survival.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "water_drip"
+      ],
+      "actors": [
+        {
+          "id": "player",
+          "type": "human",
+          "x": 0.6,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "right",
+          "pose": "idle",
+          "item": "flashlight",
+          "expression": "calm"
+        }
+      ],
+      "props": [
+        {
+          "type": "shelf",
+          "x": 0.8,
+          "y": 0.75,
+          "label": "Supplies"
+        }
+      ]
+    },
+    {
+      "id": "sc_19",
+      "duration": 20.0,
+      "hud": "BODEGA - 03:18 AM",
+      "chapter": "",
+      "background": "apartment",
+      "lighting": "flashlight",
+      "weather": "none",
+      "camera": "pan_left",
+      "narration": "I grabbed a roll of duct tape, a heavy iron crowbar from the hardware aisle, and a large first-aid kit. My hands shook as I wrapped tape around my forearms to protect against potential bites. Every instinct told me this sanctuary was only temporary.",
+      "caption_style": "whisper",
+      "sfx": [
+        "riser"
+      ],
+      "actors": [
+        {
+          "id": "player",
+          "type": "human",
+          "x": 0.5,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "left",
+          "pose": "idle",
+          "item": "backpack",
+          "expression": "scared"
+        }
+      ],
+      "props": [
+        {
+          "type": "box",
+          "x": 0.3,
+          "y": 0.8,
+          "label": "First Aid"
+        }
+      ]
+    },
+    {
+      "id": "sc_20",
+      "duration": 22.0,
+      "hud": "BODEGA - 03:25 AM",
+      "chapter": "",
+      "background": "apartment",
+      "lighting": "flicker",
+      "weather": "none",
+      "camera": "zoom_in",
+      "narration": "Retreating behind the cash counter for better cover, I flicked on a small battery-powered desk radio. The emergency broadcast frequency was entirely dead now—replaced only by a high-pitched, automated digital tone repeating coordinates for a military quarantine zone across the river.",
+      "caption_style": "typewriter",
+      "sfx": [
+        "radio_static",
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "player",
+          "type": "human",
+          "x": 0.45,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "radio",
+          "expression": "shock"
+        }
+      ],
+      "props": [
+        {
+          "type": "counter",
+          "x": 0.5,
+          "y": 0.8,
+          "label": "Checkout Counter"
+        }
+      ]
+    },
+    {
+      "id": "sc_21",
+      "duration": 21.0,
+      "hud": "BODEGA - 03:32 AM",
+      "chapter": "The Knock on the Metal Shutter",
+      "background": "apartment",
+      "lighting": "flicker",
+      "weather": "none",
+      "camera": "static",
+      "narration": "I closed my eyes for a brief moment, letting out a long, shuddering breath. I had made it through the first wave. I was alive, armed, and barricaded inside. For the first time since the sirens started, a faint spark of hope flickered in my chest.",
+      "caption_style": "whisper",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "player",
+          "type": "human",
+          "x": 0.5,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "left",
+          "pose": "idle",
+          "item": "flashlight",
+          "expression": "calm"
+        }
+      ],
+      "props": [
+        {
+          "type": "shelf",
+          "x": 0.8,
+          "y": 0.75,
+          "label": "Snacks"
+        }
+      ]
+    },
+    {
+      "id": "sc_22",
+      "duration": 21.5,
+      "hud": "BODEGA - 03:40 AM",
+      "chapter": "",
+      "background": "apartment",
+      "lighting": "flicker",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "Then, the sudden sound froze the blood in my veins. *Tap. Tap. Tap.* A deliberate, rhythmic metallic knock echoed from the heavy steel shutter guarding the storefront entrance. Someone—or something—was standing right outside in the dark.",
+      "caption_style": "warning",
+      "sfx": [
+        "knock",
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "player",
+          "type": "human",
+          "x": 0.5,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "left",
+          "pose": "panic",
+          "item": "flashlight",
+          "expression": "shock"
+        }
+      ],
+      "props": [
+        {
+          "type": "shutter",
+          "x": 0.1,
+          "y": 0.75,
+          "label": "Metal Shutter"
+        }
+      ]
+    },
+    {
+      "id": "sc_23",
+      "duration": 22.0,
+      "hud": "BODEGA - 03:42 AM",
+      "chapter": "",
+      "background": "apartment",
+      "lighting": "pitch_black",
+      "weather": "none",
+      "camera": "shake_hard",
+      "narration": "A raspy, human-sounding voice whispered from behind the steel plating, speaking words that sent a chill straight to my marrow. *'Please... let me in... I'm still one of us...'* But the overhead fluorescent light flickered and died, plunging the store into absolute, terrifying darkness.",
+      "caption_style": "warning",
+      "sfx": [
+        "knock",
+        "scream_sting"
+      ],
+      "actors": [
+        {
+          "id": "player",
+          "type": "human",
+          "x": 0.6,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "left",
+          "pose": "crouch",
+          "item": "flashlight",
+          "expression": "shock"
+        }
+      ],
+      "props": [
+        {
+          "type": "shutter",
+          "x": 0.1,
+          "y": 0.75,
+          "label": "Front Entrance"
+        }
+      ]
+    },
+    {
+      "id": "sc_24",
+      "duration": 21.0,
+      "hud": "DAY 1 - CLIFFHANGER",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "pitch_black",
+      "weather": "none",
+      "camera": "static",
+      "narration": "I didn't answer. I didn't even breathe. Because beneath the floorboards, right beneath my boots, another heavy knock answered from the basement. Subscribe now and hit that notification bell so you don't miss Episode 2 of Zombie Apocalypse: Dead Signal.",
+      "caption_style": "typewriter",
+      "sfx": [
+        "knock",
+        "zombie_groan"
+      ],
+      "actors": [
+        {
+          "id": "player",
+          "type": "human",
+          "x": 0.5,
+          "y": 0.78,
+          "scale": 1.0,
+          "facing": "left",
+          "pose": "panic",
+          "item": "flashlight",
+          "expression": "shock"
+        }
+      ],
+      "props": [
+        {
+          "type": "cta",
+          "x": 0.5,
+          "y": 0.5,
+          "label": "Subscribe for Ep 2"
+        }
+      ]
+    }
+  ]
+}

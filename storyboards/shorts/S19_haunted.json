@@ -1,0 +1,252 @@
+{
+  "id": "S19",
+  "series": "haunted",
+  "format": "short",
+  "title": "Why Did the Music Box Play Backward When I Turned Around?",
+  "hook": "Nobody touched the wind-up key. The lid opened by itself.",
+  "description": "Nobody touched the wind-up key. The lid opened by itself.\n\nHigh-retention vertical Short teasing Haunted House: Blackwood Manor Episode 2.\n\nSeries: Haunted House: Blackwood Manor\nSubscribe to STICKMAN AFTER DARK (@StickmanAfterDark) for daily Stickman Horror & Survival stories!\n\n#shorts #stickmanhorror #survivalshorts #hauntedhouse #scaryanimation #horrortwist",
+  "tags": [
+    "shorts",
+    "stickman horror",
+    "survival shorts",
+    "haunted house",
+    "scary animation",
+    "horror twist"
+  ],
+  "thumbnail": {
+    "headline": "MUSIC BOX",
+    "subline": "HAUNTED HOUSE",
+    "scene_preset": "mansion",
+    "actor_pose": "flashlight",
+    "threat": "ghost",
+    "accent": "#ef4444"
+  },
+  "voice": "en-GB-RyanNeural",
+  "scenes": [
+    {
+      "id": "sc_01",
+      "duration": 7.0,
+      "hud": "MUSIC BOX • HOOK",
+      "background": "mansion",
+      "lighting": "candle",
+      "weather": "rain",
+      "camera": "zoom_in",
+      "narration": "Nobody touched the wind-up key. The lid opened by itself.",
+      "caption_style": "warning",
+      "sfx": [
+        "thunder",
+        "riser"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.48,
+          "y": 0.69,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.5
+        }
+      ],
+      "props": [
+        {
+          "type": "clock",
+          "x": 0.82,
+          "label": "12:07"
+        }
+      ]
+    },
+    {
+      "id": "sc_02",
+      "duration": 7.0,
+      "hud": "MUSIC BOX • DISCOVERY",
+      "background": "attic",
+      "lighting": "storm",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "I stayed completely frozen, counting every second in the dark. Whatever was outside already knew I was awake.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.48,
+          "y": 0.69,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.5
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_03",
+      "duration": 7.0,
+      "hud": "MUSIC BOX • ESCALATION",
+      "background": "corridor",
+      "lighting": "flicker",
+      "weather": "rain",
+      "camera": "pan_right",
+      "narration": "The air turned freezing cold. A single shadow crept across the floor and stopped right in front of me.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "knock",
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.28,
+          "y": 0.69,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "panic",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.34
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.78,
+          "y": 0.69,
+          "scale": 1.25,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": [
+        {
+          "type": "hanging_bulb",
+          "x": 0.5,
+          "y": 0.18
+        }
+      ]
+    },
+    {
+      "id": "sc_04",
+      "duration": 7.0,
+      "hud": "MUSIC BOX • MISTAKE",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "none",
+      "camera": "zoom_in",
+      "narration": "I reached for the nearest exit—and realized too late that the lock had been opened from the inside.",
+      "caption_style": "warning",
+      "sfx": [
+        "scream_sting"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.28,
+          "y": 0.69,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.68,
+          "y": 0.69,
+          "scale": 1.37,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_05",
+      "duration": 7.0,
+      "hud": "MUSIC BOX • CLIMAX",
+      "background": "blackout",
+      "lighting": "candle",
+      "weather": "rain",
+      "camera": "shake_hard",
+      "narration": "Then the light flickered once. Twice. On the third blink, it was standing two inches from my face.",
+      "caption_style": "warning",
+      "sfx": [
+        "scream_sting",
+        "bang"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.28,
+          "y": 0.69,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.16
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.5800000000000001,
+          "y": 0.69,
+          "scale": 1.49,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_06",
+      "duration": 7.0,
+      "hud": "MUSIC BOX • CTA",
+      "background": "mansion",
+      "lighting": "storm",
+      "weather": "none",
+      "camera": "zoom_out",
+      "narration": "What would you do in that moment? Comment your survival choice below—and watch the full episode on our channel.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.48,
+          "y": 0.69,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "point",
+          "item": "none",
+          "expression": "calm",
+          "move_to_x": 0.5
+        }
+      ],
+      "props": [
+        {
+          "type": "clock",
+          "x": 0.82,
+          "label": "12:07"
+        }
+      ]
+    }
+  ]
+}

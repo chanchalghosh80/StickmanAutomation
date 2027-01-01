@@ -1,0 +1,118 @@
+{
+  "id": "S02",
+  "series": "trapped",
+  "format": "short",
+  "title": "30 Days Trapped on Floor 13 — Why Did the Elevator Skip 13?",
+  "hook": "I pressed Lobby ten times. The buttons burned out one by one.",
+  "description": "Every stairwell door locked from the outside. Every elevator display froze on 13.\n\nWatch Floor 13 Episode 1 on STICKMAN AFTER DARK.\n\n#shorts #30daystrapped #stickmanhorror #survival #claustrophobia",
+  "tags": ["shorts", "30 days trapped", "stickman survival", "floor 13", "horror twist"],
+  "thumbnail": {
+    "headline": "FLOOR 13",
+    "subline": "LOCKED IN",
+    "scene_preset": "stairwell",
+    "actor_pose": "panic",
+    "threat": "shadow",
+    "accent": "#f59e0b"
+  },
+  "voice": "en-US-GuyNeural",
+  "scenes": [
+    {
+      "id": "sc_01",
+      "duration": 6.5,
+      "hud": "DAY 01 • FLOOR 13",
+      "background": "corridor",
+      "lighting": "flicker",
+      "weather": "none",
+      "camera": "zoom_in",
+      "narration": "I pressed Lobby ten times. Every button sparked and went dark—except the glowing red number thirteen.",
+      "caption_style": "warning",
+      "sfx": ["bang", "radio_static"],
+      "actors": [
+        {"id": "hero", "type": "human", "x": 0.45, "y": 0.69, "scale": 1.15, "facing": "right", "pose": "point", "item": "backpack", "expression": "shock"}
+      ],
+      "props": [{"type": "hanging_bulb", "x": 0.5, "y": 0.17}]
+    },
+    {
+      "id": "sc_02",
+      "duration": 6.5,
+      "hud": "WATER: 04 BOTTLES",
+      "background": "apartment",
+      "lighting": "emergency",
+      "weather": "none",
+      "camera": "pan_left",
+      "narration": "I checked my supplies. Four bottles of water, zero signal, and a stairwell door welded shut from the outside.",
+      "caption_style": "kinetic",
+      "sfx": ["water_drip", "heartbeat"],
+      "actors": [
+        {"id": "hero", "type": "human", "x": 0.54, "y": 0.69, "scale": 1.12, "facing": "left", "pose": "crouch", "item": "bottle", "expression": "scared"}
+      ],
+      "props": [{"type": "crate", "x": 0.34, "y": 0.69}, {"type": "door", "x": 0.80, "y": 0.69, "label": "STAIRS"}]
+    },
+    {
+      "id": "sc_03",
+      "duration": 7.0,
+      "hud": "DAY 03 • 03:00 AM",
+      "background": "apartment",
+      "lighting": "pitch_black",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "On day three, the vents started breathing. Slow metallic taps crawled directly above my ceiling.",
+      "caption_style": "kinetic",
+      "sfx": ["knock", "door_creak"],
+      "actors": [
+        {"id": "hero", "type": "human", "x": 0.42, "y": 0.69, "scale": 1.16, "facing": "right", "pose": "flashlight", "item": "flashlight", "expression": "shock"}
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_04",
+      "duration": 7.0,
+      "hud": "29 TALLY MARKS",
+      "background": "stairwell",
+      "lighting": "flashlight",
+      "weather": "fog",
+      "camera": "zoom_in",
+      "narration": "Behind the paint I found twenty-nine tally marks—and a note that said: do not open day fourteen.",
+      "caption_style": "warning",
+      "sfx": ["riser", "heartbeat"],
+      "actors": [
+        {"id": "hero", "type": "human", "x": 0.32, "y": 0.69, "scale": 1.12, "facing": "right", "pose": "flashlight", "item": "flashlight", "expression": "scared"},
+        {"id": "shadow_1", "type": "shadow", "x": 0.78, "y": 0.69, "scale": 1.32, "facing": "left", "pose": "idle", "expression": "blank"}
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_05",
+      "duration": 6.5,
+      "hud": "WHO IS HERE?",
+      "background": "corridor",
+      "lighting": "emergency",
+      "weather": "none",
+      "camera": "shake_hard",
+      "narration": "I woke up with three bottles left—and wet footprints leading straight toward my bed.",
+      "caption_style": "warning",
+      "sfx": ["scream_sting", "footsteps"],
+      "actors": [
+        {"id": "hero", "type": "human", "x": 0.28, "y": 0.69, "scale": 1.16, "facing": "right", "pose": "panic", "item": "bottle", "expression": "shock"},
+        {"id": "shadow_1", "type": "shadow", "x": 0.70, "y": 0.69, "scale": 1.40, "facing": "left", "pose": "walk", "move_to_x": 0.56}
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_06",
+      "duration": 6.0,
+      "hud": "FLOOR 13 • EP 01",
+      "background": "blackout",
+      "lighting": "flicker",
+      "weather": "none",
+      "camera": "zoom_out",
+      "narration": "How many days would you survive on Floor 13? Drop your strategy below and watch Episode One.",
+      "caption_style": "kinetic",
+      "sfx": ["heartbeat"],
+      "actors": [
+        {"id": "hero", "type": "human", "x": 0.50, "y": 0.69, "scale": 1.20, "facing": "right", "pose": "idle", "item": "flashlight", "expression": "scared"}
+      ],
+      "props": []
+    }
+  ]
+}

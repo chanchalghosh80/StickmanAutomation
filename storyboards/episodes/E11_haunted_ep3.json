@@ -1,0 +1,827 @@
+{
+  "id": "E11",
+  "series": "haunted",
+  "format": "episode",
+  "title": "What We Found Under Blackwood Manor's Basement (Ep. 3)",
+  "hook": "Behind the brick wall was a second staircase going straight down into cold water.",
+  "description": "Behind the brick wall was a second staircase going straight down into cold water.\n\nDescending beneath the foundation reveals old patient files, a flickering bulb hallway, and an entity mimicking family silhouettes.\n\nSeries: Haunted House: Blackwood Manor\nSubscribe to STICKMAN AFTER DARK (@StickmanAfterDark) for daily Stickman Horror & Survival stories!\n\nChapters:\n00:00 Behind the Bricks\n01:35 Cold Water Stairs\n03:15 The Ledger of Names\n05:00 The Flickering Corridor\n06:50 Extinguished Match\n08:00 My Name Was Next\n\n#stickmanhorror #stickmansurvival #hauntedhouse #scarystoriesanimated #horroranimation #survivalstory",
+  "tags": [
+    "stickman horror",
+    "stickman survival",
+    "haunted house",
+    "scary stories animated",
+    "horror animation",
+    "survival story"
+  ],
+  "thumbnail": {
+    "headline": "SUB-LEVEL",
+    "subline": "IT'S AWAKE",
+    "scene_preset": "mansion",
+    "actor_pose": "flashlight",
+    "threat": "ghost",
+    "accent": "#ef4444"
+  },
+  "voice": "en-GB-RyanNeural",
+  "scenes": [
+    {
+      "id": "sc_01",
+      "duration": 20.8,
+      "hud": "EP 3 • BEHIND THE BRICKS",
+      "chapter": "Behind the Bricks",
+      "background": "mansion",
+      "lighting": "candle",
+      "weather": "rain",
+      "camera": "zoom_in",
+      "narration": "Behind the brick wall was a second staircase going straight down into cold water.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "thunder"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_02",
+      "duration": 20.8,
+      "hud": "EP 3 • BEHIND THE BRICKS",
+      "chapter": "",
+      "background": "attic",
+      "lighting": "storm",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 1, Behind the Bricks. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_03",
+      "duration": 20.8,
+      "hud": "EP 3 • BEHIND THE BRICKS",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "flicker",
+      "weather": "rain",
+      "camera": "shake_soft",
+      "narration": "Chapter 1, Behind the Bricks. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "knock"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.46
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_04",
+      "duration": 20.8,
+      "hud": "EP 3 • BEHIND THE BRICKS",
+      "chapter": "",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 1, Behind the Bricks. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.52
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_05",
+      "duration": 20.8,
+      "hud": "EP 3 • COLD WATER STAIRS",
+      "chapter": "Cold Water Stairs",
+      "background": "attic",
+      "lighting": "storm",
+      "weather": "rain",
+      "camera": "zoom_in",
+      "narration": "Chapter 2, Cold Water Stairs. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_06",
+      "duration": 20.8,
+      "hud": "EP 3 • COLD WATER STAIRS",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "flicker",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 2, Cold Water Stairs. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "knock"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_07",
+      "duration": 20.8,
+      "hud": "EP 3 • COLD WATER STAIRS",
+      "chapter": "",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "rain",
+      "camera": "shake_soft",
+      "narration": "Chapter 2, Cold Water Stairs. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.46
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_08",
+      "duration": 20.8,
+      "hud": "EP 3 • COLD WATER STAIRS",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "candle",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 2, Cold Water Stairs. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "scream_sting"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.52
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_09",
+      "duration": 20.8,
+      "hud": "EP 3 • THE LEDGER OF NAMES",
+      "chapter": "The Ledger of Names",
+      "background": "corridor",
+      "lighting": "flicker",
+      "weather": "rain",
+      "camera": "zoom_in",
+      "narration": "Chapter 3, The Ledger of Names. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "knock"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_10",
+      "duration": 20.8,
+      "hud": "EP 3 • THE LEDGER OF NAMES",
+      "chapter": "",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 3, The Ledger of Names. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_11",
+      "duration": 20.8,
+      "hud": "EP 3 • THE LEDGER OF NAMES",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "candle",
+      "weather": "rain",
+      "camera": "shake_soft",
+      "narration": "Chapter 3, The Ledger of Names. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "scream_sting"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_12",
+      "duration": 20.8,
+      "hud": "EP 3 • THE LEDGER OF NAMES",
+      "chapter": "",
+      "background": "mansion",
+      "lighting": "storm",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 3, The Ledger of Names. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "wind_gust"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_13",
+      "duration": 20.8,
+      "hud": "EP 3 • THE FLICKERING CORRIDOR",
+      "chapter": "The Flickering Corridor",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "rain",
+      "camera": "zoom_in",
+      "narration": "Chapter 4, The Flickering Corridor. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_14",
+      "duration": 20.8,
+      "hud": "EP 3 • THE FLICKERING CORRIDOR",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "candle",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 4, The Flickering Corridor. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "scream_sting"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_15",
+      "duration": 20.8,
+      "hud": "EP 3 • THE FLICKERING CORRIDOR",
+      "chapter": "",
+      "background": "mansion",
+      "lighting": "storm",
+      "weather": "rain",
+      "camera": "shake_soft",
+      "narration": "Chapter 4, The Flickering Corridor. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "wind_gust"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_16",
+      "duration": 20.8,
+      "hud": "EP 3 • THE FLICKERING CORRIDOR",
+      "chapter": "",
+      "background": "attic",
+      "lighting": "flicker",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 4, The Flickering Corridor. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "thunder"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_17",
+      "duration": 20.8,
+      "hud": "EP 3 • EXTINGUISHED MATCH",
+      "chapter": "Extinguished Match",
+      "background": "blackout",
+      "lighting": "candle",
+      "weather": "rain",
+      "camera": "zoom_in",
+      "narration": "Chapter 5, Extinguished Match. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "scream_sting"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_18",
+      "duration": 20.8,
+      "hud": "EP 3 • EXTINGUISHED MATCH",
+      "chapter": "",
+      "background": "mansion",
+      "lighting": "storm",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 5, Extinguished Match. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "wind_gust"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_19",
+      "duration": 20.8,
+      "hud": "EP 3 • EXTINGUISHED MATCH",
+      "chapter": "",
+      "background": "attic",
+      "lighting": "flicker",
+      "weather": "rain",
+      "camera": "shake_soft",
+      "narration": "Chapter 5, Extinguished Match. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "thunder"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_20",
+      "duration": 20.8,
+      "hud": "EP 3 • EXTINGUISHED MATCH",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "pitch_black",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 5, Extinguished Match. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_21",
+      "duration": 20.8,
+      "hud": "EP 3 • MY NAME WAS NEXT",
+      "chapter": "My Name Was Next",
+      "background": "mansion",
+      "lighting": "storm",
+      "weather": "rain",
+      "camera": "zoom_in",
+      "narration": "Chapter 6, My Name Was Next. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "wind_gust"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_22",
+      "duration": 20.8,
+      "hud": "EP 3 • MY NAME WAS NEXT",
+      "chapter": "",
+      "background": "attic",
+      "lighting": "flicker",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 6, My Name Was Next. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "thunder"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_23",
+      "duration": 20.8,
+      "hud": "EP 3 • MY NAME WAS NEXT",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "pitch_black",
+      "weather": "rain",
+      "camera": "shake_soft",
+      "narration": "Chapter 6, My Name Was Next. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_24",
+      "duration": 20.8,
+      "hud": "EP 3 • MY NAME WAS NEXT",
+      "chapter": "",
+      "background": "basement",
+      "lighting": "candle",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 6, My Name Was Next. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "knock"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    }
+  ]
+}

@@ -1,0 +1,827 @@
+{
+  "id": "E30",
+  "series": "trapped",
+  "format": "episode",
+  "title": "Breaking Out Through the Basement Cistern (Season 2 Finale)",
+  "hook": "The blueprint showed no doors on Level 0—only a drainage pipe wide enough for one person.",
+  "description": "The blueprint showed no doors on Level 0—only a drainage pipe wide enough for one person.\n\nFlooded race through Building B's sub-basement cistern while locks slam behind one corridor at a time.\n\nSeries: 30 Days Trapped: Floor 13\nSubscribe to STICKMAN AFTER DARK (@StickmanAfterDark) for daily Stickman Horror & Survival stories!\n\nChapters:\n00:00 Blueprint Secret\n01:50 Sub-Basement Descent\n03:45 Rising Cistern\n05:40 The Iron Grate\n07:45 Streetlight Through Mud\n09:10 Building C Ahead\n\n#stickmanhorror #stickmansurvival #30daystrapped #scarystoriesanimated #horroranimation #survivalstory",
+  "tags": [
+    "stickman horror",
+    "stickman survival",
+    "30 days trapped",
+    "scary stories animated",
+    "horror animation",
+    "survival story"
+  ],
+  "thumbnail": {
+    "headline": "ESCAPE?",
+    "subline": "LEVEL ZERO",
+    "scene_preset": "apartment",
+    "actor_pose": "flashlight",
+    "threat": "shadow",
+    "accent": "#f59e0b"
+  },
+  "voice": "en-US-GuyNeural",
+  "scenes": [
+    {
+      "id": "sc_01",
+      "duration": 23.8,
+      "hud": "EP 8 • BLUEPRINT SECRET",
+      "chapter": "Blueprint Secret",
+      "background": "apartment",
+      "lighting": "flicker",
+      "weather": "none",
+      "camera": "zoom_in",
+      "narration": "The blueprint showed no doors on Level 0—only a drainage pipe wide enough for one person.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "water_drip"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_02",
+      "duration": 23.8,
+      "hud": "EP 8 • BLUEPRINT SECRET",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "emergency",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 1, Blueprint Secret. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "knock"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_03",
+      "duration": 23.8,
+      "hud": "EP 8 • BLUEPRINT SECRET",
+      "chapter": "",
+      "background": "stairwell",
+      "lighting": "flashlight",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "Chapter 1, Blueprint Secret. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.46
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_04",
+      "duration": 23.8,
+      "hud": "EP 8 • BLUEPRINT SECRET",
+      "chapter": "",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 1, Blueprint Secret. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.52
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_05",
+      "duration": 23.8,
+      "hud": "EP 8 • SUB-BASEMENT DESCENT",
+      "chapter": "Sub-Basement Descent",
+      "background": "corridor",
+      "lighting": "emergency",
+      "weather": "none",
+      "camera": "zoom_in",
+      "narration": "Chapter 2, Sub-Basement Descent. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "knock"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_06",
+      "duration": 23.8,
+      "hud": "EP 8 • SUB-BASEMENT DESCENT",
+      "chapter": "",
+      "background": "stairwell",
+      "lighting": "flashlight",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 2, Sub-Basement Descent. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_07",
+      "duration": 23.8,
+      "hud": "EP 8 • SUB-BASEMENT DESCENT",
+      "chapter": "",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "Chapter 2, Sub-Basement Descent. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.46
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_08",
+      "duration": 23.8,
+      "hud": "EP 8 • SUB-BASEMENT DESCENT",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "flicker",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 2, Sub-Basement Descent. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "riser"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.52
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_09",
+      "duration": 23.8,
+      "hud": "EP 8 • RISING CISTERN",
+      "chapter": "Rising Cistern",
+      "background": "stairwell",
+      "lighting": "flashlight",
+      "weather": "none",
+      "camera": "zoom_in",
+      "narration": "Chapter 3, Rising Cistern. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_10",
+      "duration": 23.8,
+      "hud": "EP 8 • RISING CISTERN",
+      "chapter": "",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 3, Rising Cistern. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_11",
+      "duration": 23.8,
+      "hud": "EP 8 • RISING CISTERN",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "flicker",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "Chapter 3, Rising Cistern. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "riser"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "bottle",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_12",
+      "duration": 23.8,
+      "hud": "EP 8 • RISING CISTERN",
+      "chapter": "",
+      "background": "apartment",
+      "lighting": "emergency",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 3, Rising Cistern. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "radio_static"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "bottle",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_13",
+      "duration": 23.8,
+      "hud": "EP 8 • THE IRON GRATE",
+      "chapter": "The Iron Grate",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "none",
+      "camera": "zoom_in",
+      "narration": "Chapter 4, The Iron Grate. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_14",
+      "duration": 23.8,
+      "hud": "EP 8 • THE IRON GRATE",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "flicker",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 4, The Iron Grate. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "riser"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_15",
+      "duration": 23.8,
+      "hud": "EP 8 • THE IRON GRATE",
+      "chapter": "",
+      "background": "apartment",
+      "lighting": "emergency",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "Chapter 4, The Iron Grate. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "radio_static"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "bottle",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_16",
+      "duration": 23.8,
+      "hud": "EP 8 • THE IRON GRATE",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "flashlight",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 4, The Iron Grate. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "water_drip"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "bottle",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_17",
+      "duration": 23.8,
+      "hud": "EP 8 • STREETLIGHT THROUGH MUD",
+      "chapter": "Streetlight Through Mud",
+      "background": "blackout",
+      "lighting": "flicker",
+      "weather": "none",
+      "camera": "zoom_in",
+      "narration": "Chapter 5, Streetlight Through Mud. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "riser"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_18",
+      "duration": 23.8,
+      "hud": "EP 8 • STREETLIGHT THROUGH MUD",
+      "chapter": "",
+      "background": "apartment",
+      "lighting": "emergency",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 5, Streetlight Through Mud. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "radio_static"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_19",
+      "duration": 23.8,
+      "hud": "EP 8 • STREETLIGHT THROUGH MUD",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "flashlight",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "Chapter 5, Streetlight Through Mud. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "water_drip"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "bottle",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_20",
+      "duration": 23.8,
+      "hud": "EP 8 • STREETLIGHT THROUGH MUD",
+      "chapter": "",
+      "background": "stairwell",
+      "lighting": "pitch_black",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 5, Streetlight Through Mud. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "knock"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "bottle",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_21",
+      "duration": 23.8,
+      "hud": "EP 8 • BUILDING C AHEAD",
+      "chapter": "Building C Ahead",
+      "background": "apartment",
+      "lighting": "emergency",
+      "weather": "none",
+      "camera": "zoom_in",
+      "narration": "Chapter 6, Building C Ahead. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "radio_static"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_22",
+      "duration": 23.8,
+      "hud": "EP 8 • BUILDING C AHEAD",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "flashlight",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 6, Building C Ahead. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "water_drip"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_23",
+      "duration": 23.8,
+      "hud": "EP 8 • BUILDING C AHEAD",
+      "chapter": "",
+      "background": "stairwell",
+      "lighting": "pitch_black",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "Chapter 6, Building C Ahead. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "knock"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "bottle",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_24",
+      "duration": 23.8,
+      "hud": "EP 8 • BUILDING C AHEAD",
+      "chapter": "",
+      "background": "basement",
+      "lighting": "flicker",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 6, Building C Ahead. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "bottle",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    }
+  ]
+}

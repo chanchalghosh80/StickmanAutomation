@@ -1,0 +1,827 @@
+{
+  "id": "E18",
+  "series": "trapped",
+  "format": "episode",
+  "title": "Building B — 30 More Days With No Windows (S2 Ep. 1)",
+  "hook": "The skywalk to Building B sealed behind me. Inside, every door had a number written in wet chalk.",
+  "description": "The skywalk to Building B sealed behind me. Inside, every door had a number written in wet chalk.\n\nForced into an identical windowless tower where fluorescent lights buzz only when someone steps off the carpet.\n\nSeries: 30 Days Trapped: Floor 13\nSubscribe to STICKMAN AFTER DARK (@StickmanAfterDark) for daily Stickman Horror & Survival stories!\n\nChapters:\n00:00 The Sealed Skywalk\n01:25 Chalk Numbers\n03:00 Motion-Lit Hallway\n04:35 Room B-07\n06:10 Second Set of Footsteps\n07:10 Lights Stay On\n\n#stickmanhorror #stickmansurvival #30daystrapped #scarystoriesanimated #horroranimation #survivalstory",
+  "tags": [
+    "stickman horror",
+    "stickman survival",
+    "30 days trapped",
+    "scary stories animated",
+    "horror animation",
+    "survival story"
+  ],
+  "thumbnail": {
+    "headline": "BUILDING B",
+    "subline": "NO WINDOWS",
+    "scene_preset": "apartment",
+    "actor_pose": "flashlight",
+    "threat": "shadow",
+    "accent": "#f59e0b"
+  },
+  "voice": "en-US-GuyNeural",
+  "scenes": [
+    {
+      "id": "sc_01",
+      "duration": 19.2,
+      "hud": "EP 5 • THE SEALED SKYWALK",
+      "chapter": "The Sealed Skywalk",
+      "background": "apartment",
+      "lighting": "flicker",
+      "weather": "none",
+      "camera": "zoom_in",
+      "narration": "The skywalk to Building B sealed behind me. Inside, every door had a number written in wet chalk.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "water_drip"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_02",
+      "duration": 19.2,
+      "hud": "EP 5 • THE SEALED SKYWALK",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "emergency",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 1, The Sealed Skywalk. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "knock"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_03",
+      "duration": 19.2,
+      "hud": "EP 5 • THE SEALED SKYWALK",
+      "chapter": "",
+      "background": "stairwell",
+      "lighting": "flashlight",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "Chapter 1, The Sealed Skywalk. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.46
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_04",
+      "duration": 19.2,
+      "hud": "EP 5 • THE SEALED SKYWALK",
+      "chapter": "",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 1, The Sealed Skywalk. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.52
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_05",
+      "duration": 19.2,
+      "hud": "EP 5 • CHALK NUMBERS",
+      "chapter": "Chalk Numbers",
+      "background": "corridor",
+      "lighting": "emergency",
+      "weather": "none",
+      "camera": "zoom_in",
+      "narration": "Chapter 2, Chalk Numbers. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "knock"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_06",
+      "duration": 19.2,
+      "hud": "EP 5 • CHALK NUMBERS",
+      "chapter": "",
+      "background": "stairwell",
+      "lighting": "flashlight",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 2, Chalk Numbers. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_07",
+      "duration": 19.2,
+      "hud": "EP 5 • CHALK NUMBERS",
+      "chapter": "",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "Chapter 2, Chalk Numbers. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.46
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_08",
+      "duration": 19.2,
+      "hud": "EP 5 • CHALK NUMBERS",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "flicker",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 2, Chalk Numbers. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "riser"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.52
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_09",
+      "duration": 19.2,
+      "hud": "EP 5 • MOTION-LIT HALLWAY",
+      "chapter": "Motion-Lit Hallway",
+      "background": "stairwell",
+      "lighting": "flashlight",
+      "weather": "none",
+      "camera": "zoom_in",
+      "narration": "Chapter 3, Motion-Lit Hallway. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_10",
+      "duration": 19.2,
+      "hud": "EP 5 • MOTION-LIT HALLWAY",
+      "chapter": "",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 3, Motion-Lit Hallway. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_11",
+      "duration": 19.2,
+      "hud": "EP 5 • MOTION-LIT HALLWAY",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "flicker",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "Chapter 3, Motion-Lit Hallway. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "riser"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "bottle",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_12",
+      "duration": 19.2,
+      "hud": "EP 5 • MOTION-LIT HALLWAY",
+      "chapter": "",
+      "background": "apartment",
+      "lighting": "emergency",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 3, Motion-Lit Hallway. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "radio_static"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "bottle",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_13",
+      "duration": 19.2,
+      "hud": "EP 5 • ROOM B-07",
+      "chapter": "Room B-07",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "none",
+      "camera": "zoom_in",
+      "narration": "Chapter 4, Room B-07. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_14",
+      "duration": 19.2,
+      "hud": "EP 5 • ROOM B-07",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "flicker",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 4, Room B-07. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "riser"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_15",
+      "duration": 19.2,
+      "hud": "EP 5 • ROOM B-07",
+      "chapter": "",
+      "background": "apartment",
+      "lighting": "emergency",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "Chapter 4, Room B-07. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "radio_static"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "bottle",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_16",
+      "duration": 19.2,
+      "hud": "EP 5 • ROOM B-07",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "flashlight",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 4, Room B-07. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "water_drip"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "bottle",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_17",
+      "duration": 19.2,
+      "hud": "EP 5 • SECOND SET OF FOOTSTEPS",
+      "chapter": "Second Set of Footsteps",
+      "background": "blackout",
+      "lighting": "flicker",
+      "weather": "none",
+      "camera": "zoom_in",
+      "narration": "Chapter 5, Second Set of Footsteps. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "riser"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_18",
+      "duration": 19.2,
+      "hud": "EP 5 • SECOND SET OF FOOTSTEPS",
+      "chapter": "",
+      "background": "apartment",
+      "lighting": "emergency",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 5, Second Set of Footsteps. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "radio_static"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_19",
+      "duration": 19.2,
+      "hud": "EP 5 • SECOND SET OF FOOTSTEPS",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "flashlight",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "Chapter 5, Second Set of Footsteps. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "water_drip"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "bottle",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_20",
+      "duration": 19.2,
+      "hud": "EP 5 • SECOND SET OF FOOTSTEPS",
+      "chapter": "",
+      "background": "stairwell",
+      "lighting": "pitch_black",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 5, Second Set of Footsteps. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "knock"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "bottle",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_21",
+      "duration": 19.2,
+      "hud": "EP 5 • LIGHTS STAY ON",
+      "chapter": "Lights Stay On",
+      "background": "apartment",
+      "lighting": "emergency",
+      "weather": "none",
+      "camera": "zoom_in",
+      "narration": "Chapter 6, Lights Stay On. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "radio_static"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_22",
+      "duration": 19.2,
+      "hud": "EP 5 • LIGHTS STAY ON",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "flashlight",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 6, Lights Stay On. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "water_drip"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "bottle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_23",
+      "duration": 19.2,
+      "hud": "EP 5 • LIGHTS STAY ON",
+      "chapter": "",
+      "background": "stairwell",
+      "lighting": "pitch_black",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "Chapter 6, Lights Stay On. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "knock"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "bottle",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_24",
+      "duration": 19.2,
+      "hud": "EP 5 • LIGHTS STAY ON",
+      "chapter": "",
+      "background": "basement",
+      "lighting": "flicker",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 6, Lights Stay On. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "bottle",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "shadow",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "idle",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    }
+  ]
+}

@@ -1,0 +1,827 @@
+{
+  "id": "E23",
+  "series": "haunted",
+  "format": "episode",
+  "title": "Never Answer the Knock From the Servants' Bell (S2 Ep. 2)",
+  "hook": "The brass call bell in Room 4 rang violently—even though the wire had been cut fifty years ago.",
+  "description": "The brass call bell in Room 4 rang violently—even though the wire had been cut fifty years ago.\n\nTracing the rusted bell wires leads into a narrow service hallway where portraits blink one by one.\n\nSeries: Haunted House: Blackwood Manor\nSubscribe to STICKMAN AFTER DARK (@StickmanAfterDark) for daily Stickman Horror & Survival stories!\n\nChapters:\n00:00 Brass Bell at 2 AM\n01:35 Snapped Copper Lines\n03:15 The Narrow Hallway\n05:00 Blinking Frames\n06:40 Cold Breath Behind\n07:45 Locked in the Pantry\n\n#stickmanhorror #stickmansurvival #hauntedhouse #scarystoriesanimated #horroranimation #survivalstory",
+  "tags": [
+    "stickman horror",
+    "stickman survival",
+    "haunted house",
+    "scary stories animated",
+    "horror animation",
+    "survival story"
+  ],
+  "thumbnail": {
+    "headline": "CUT WIRE",
+    "subline": "IT STILL RINGS",
+    "scene_preset": "mansion",
+    "actor_pose": "flashlight",
+    "threat": "ghost",
+    "accent": "#ef4444"
+  },
+  "voice": "en-GB-RyanNeural",
+  "scenes": [
+    {
+      "id": "sc_01",
+      "duration": 20.2,
+      "hud": "EP 6 • BRASS BELL AT 2 AM",
+      "chapter": "Brass Bell at 2 AM",
+      "background": "mansion",
+      "lighting": "candle",
+      "weather": "rain",
+      "camera": "zoom_in",
+      "narration": "The brass call bell in Room 4 rang violently—even though the wire had been cut fifty years ago.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "thunder"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_02",
+      "duration": 20.2,
+      "hud": "EP 6 • BRASS BELL AT 2 AM",
+      "chapter": "",
+      "background": "attic",
+      "lighting": "storm",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 1, Brass Bell at 2 AM. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_03",
+      "duration": 20.2,
+      "hud": "EP 6 • BRASS BELL AT 2 AM",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "flicker",
+      "weather": "rain",
+      "camera": "shake_soft",
+      "narration": "Chapter 1, Brass Bell at 2 AM. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "knock"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.46
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_04",
+      "duration": 20.2,
+      "hud": "EP 6 • BRASS BELL AT 2 AM",
+      "chapter": "",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 1, Brass Bell at 2 AM. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.52
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_05",
+      "duration": 20.2,
+      "hud": "EP 6 • SNAPPED COPPER LINES",
+      "chapter": "Snapped Copper Lines",
+      "background": "attic",
+      "lighting": "storm",
+      "weather": "rain",
+      "camera": "zoom_in",
+      "narration": "Chapter 2, Snapped Copper Lines. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_06",
+      "duration": 20.2,
+      "hud": "EP 6 • SNAPPED COPPER LINES",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "flicker",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 2, Snapped Copper Lines. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "knock"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_07",
+      "duration": 20.2,
+      "hud": "EP 6 • SNAPPED COPPER LINES",
+      "chapter": "",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "rain",
+      "camera": "shake_soft",
+      "narration": "Chapter 2, Snapped Copper Lines. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.46
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_08",
+      "duration": 20.2,
+      "hud": "EP 6 • SNAPPED COPPER LINES",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "candle",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 2, Snapped Copper Lines. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "scream_sting"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.52
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_09",
+      "duration": 20.2,
+      "hud": "EP 6 • THE NARROW HALLWAY",
+      "chapter": "The Narrow Hallway",
+      "background": "corridor",
+      "lighting": "flicker",
+      "weather": "rain",
+      "camera": "zoom_in",
+      "narration": "Chapter 3, The Narrow Hallway. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "knock"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_10",
+      "duration": 20.2,
+      "hud": "EP 6 • THE NARROW HALLWAY",
+      "chapter": "",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 3, The Narrow Hallway. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_11",
+      "duration": 20.2,
+      "hud": "EP 6 • THE NARROW HALLWAY",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "candle",
+      "weather": "rain",
+      "camera": "shake_soft",
+      "narration": "Chapter 3, The Narrow Hallway. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "scream_sting"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_12",
+      "duration": 20.2,
+      "hud": "EP 6 • THE NARROW HALLWAY",
+      "chapter": "",
+      "background": "mansion",
+      "lighting": "storm",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 3, The Narrow Hallway. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "wind_gust"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_13",
+      "duration": 20.2,
+      "hud": "EP 6 • BLINKING FRAMES",
+      "chapter": "Blinking Frames",
+      "background": "basement",
+      "lighting": "pitch_black",
+      "weather": "rain",
+      "camera": "zoom_in",
+      "narration": "Chapter 4, Blinking Frames. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "heartbeat"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_14",
+      "duration": 20.2,
+      "hud": "EP 6 • BLINKING FRAMES",
+      "chapter": "",
+      "background": "blackout",
+      "lighting": "candle",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 4, Blinking Frames. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "scream_sting"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_15",
+      "duration": 20.2,
+      "hud": "EP 6 • BLINKING FRAMES",
+      "chapter": "",
+      "background": "mansion",
+      "lighting": "storm",
+      "weather": "rain",
+      "camera": "shake_soft",
+      "narration": "Chapter 4, Blinking Frames. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "wind_gust"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_16",
+      "duration": 20.2,
+      "hud": "EP 6 • BLINKING FRAMES",
+      "chapter": "",
+      "background": "attic",
+      "lighting": "flicker",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 4, Blinking Frames. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "thunder"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_17",
+      "duration": 20.2,
+      "hud": "EP 6 • COLD BREATH BEHIND",
+      "chapter": "Cold Breath Behind",
+      "background": "blackout",
+      "lighting": "candle",
+      "weather": "rain",
+      "camera": "zoom_in",
+      "narration": "Chapter 5, Cold Breath Behind. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "scream_sting"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_18",
+      "duration": 20.2,
+      "hud": "EP 6 • COLD BREATH BEHIND",
+      "chapter": "",
+      "background": "mansion",
+      "lighting": "storm",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 5, Cold Breath Behind. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "wind_gust"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_19",
+      "duration": 20.2,
+      "hud": "EP 6 • COLD BREATH BEHIND",
+      "chapter": "",
+      "background": "attic",
+      "lighting": "flicker",
+      "weather": "rain",
+      "camera": "shake_soft",
+      "narration": "Chapter 5, Cold Breath Behind. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "thunder"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_20",
+      "duration": 20.2,
+      "hud": "EP 6 • COLD BREATH BEHIND",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "pitch_black",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 5, Cold Breath Behind. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_21",
+      "duration": 20.2,
+      "hud": "EP 6 • LOCKED IN THE PANTRY",
+      "chapter": "Locked in the Pantry",
+      "background": "mansion",
+      "lighting": "storm",
+      "weather": "rain",
+      "camera": "zoom_in",
+      "narration": "Chapter 6, Locked in the Pantry. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "wind_gust"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.24,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "flashlight",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.34
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_22",
+      "duration": 20.2,
+      "hud": "EP 6 • LOCKED IN THE PANTRY",
+      "chapter": "",
+      "background": "attic",
+      "lighting": "flicker",
+      "weather": "fog",
+      "camera": "pan_right",
+      "narration": "Chapter 6, Locked in the Pantry. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "kinetic",
+      "sfx": [
+        "thunder"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.3,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "walk",
+          "item": "candle",
+          "expression": "scared",
+          "move_to_x": 0.4
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_23",
+      "duration": 20.2,
+      "hud": "EP 6 • LOCKED IN THE PANTRY",
+      "chapter": "",
+      "background": "corridor",
+      "lighting": "pitch_black",
+      "weather": "rain",
+      "camera": "shake_soft",
+      "narration": "Chapter 6, Locked in the Pantry. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "door_creak"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.36,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "crouch",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.46
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "sc_24",
+      "duration": 20.2,
+      "hud": "EP 6 • LOCKED IN THE PANTRY",
+      "chapter": "",
+      "background": "basement",
+      "lighting": "candle",
+      "weather": "fog",
+      "camera": "zoom_out",
+      "narration": "Chapter 6, Locked in the Pantry. Every minute felt heavier than the last. I checked my gear, listened to the silence, and pushed one step deeper before the light failed again.",
+      "caption_style": "warning",
+      "sfx": [
+        "knock"
+      ],
+      "actors": [
+        {
+          "id": "hero",
+          "type": "human",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 1.15,
+          "facing": "right",
+          "pose": "run",
+          "item": "candle",
+          "expression": "shock",
+          "move_to_x": 0.52
+        },
+        {
+          "id": "threat_1",
+          "type": "ghost",
+          "x": 0.78,
+          "y": 0.78,
+          "scale": 1.28,
+          "facing": "left",
+          "pose": "float",
+          "expression": "blank"
+        }
+      ],
+      "props": []
+    }
+  ]
+}

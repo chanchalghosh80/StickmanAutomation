@@ -1,0 +1,132 @@
+{
+  "id": "S01",
+  "series": "zombie",
+  "format": "short",
+  "title": "Never Open the Door on Day 1 of a Zombie Outbreak #Shorts",
+  "hook": "At 2:14 AM, my neighbor begged for help. Then I saw his shadow.",
+  "description": "At 2:14 AM, the emergency broadcast cut off mid-sentence—and my neighbor started pounding on the door.\n\nWatch Episode 1 of Zombie Apocalypse: Dead Signal on STICKMAN AFTER DARK.\n\n#shorts #stickmanhorror #zombieapocalypse #survivalstory #horroranimation",
+  "tags": ["shorts", "stickman horror", "zombie apocalypse", "survival shorts", "scary animation"],
+  "thumbnail": {
+    "headline": "DAY 1 RULE",
+    "subline": "DON'T OPEN IT",
+    "scene_preset": "corridor",
+    "actor_pose": "flashlight",
+    "threat": "zombie",
+    "accent": "#84cc16"
+  },
+  "voice": "en-US-ChristopherNeural",
+  "scenes": [
+    {
+      "id": "sc_01",
+      "duration": 6.5,
+      "hud": "DAY 01 • 02:14 AM",
+      "background": "apartment",
+      "lighting": "emergency",
+      "weather": "ash",
+      "camera": "zoom_in",
+      "narration": "At two fourteen AM, the emergency broadcast died mid-sentence. Then the sirens outside turned into screaming.",
+      "caption_style": "warning",
+      "sfx": ["siren", "radio_static"],
+      "actors": [
+        {"id": "hero", "type": "human", "x": 0.42, "y": 0.69, "scale": 1.18, "facing": "right", "pose": "panic", "item": "flashlight", "expression": "shock"}
+      ],
+      "props": [
+        {"type": "tv_static", "x": 0.72, "y": 0.69, "scale": 1.1},
+        {"type": "door", "x": 0.16, "y": 0.69, "label": "4B"}
+      ]
+    },
+    {
+      "id": "sc_02",
+      "duration": 6.5,
+      "hud": "DAY 01 • 02:15 AM",
+      "background": "apartment",
+      "lighting": "flashlight",
+      "weather": "none",
+      "camera": "shake_soft",
+      "narration": "Three desperate knocks shook my door. My neighbor begged me to unlock it before they reached the stairs.",
+      "caption_style": "kinetic",
+      "sfx": ["knock", "heartbeat"],
+      "actors": [
+        {"id": "hero", "type": "human", "x": 0.62, "y": 0.69, "scale": 1.15, "facing": "left", "pose": "flashlight", "item": "flashlight", "expression": "scared", "move_to_x": 0.48}
+      ],
+      "props": [
+        {"type": "door", "x": 0.22, "y": 0.69, "label": "EXIT"},
+        {"type": "barricade", "x": 0.22, "y": 0.69}
+      ]
+    },
+    {
+      "id": "sc_03",
+      "duration": 7.0,
+      "hud": "DAY 01 • 02:16 AM",
+      "background": "corridor",
+      "lighting": "flicker",
+      "weather": "fog",
+      "camera": "zoom_in",
+      "narration": "I aimed my flashlight toward the peephole. His head was tilted sideways—and his arms hung way too low.",
+      "caption_style": "kinetic",
+      "sfx": ["zombie_groan", "riser"],
+      "actors": [
+        {"id": "hero", "type": "human", "x": 0.26, "y": 0.69, "scale": 1.08, "facing": "right", "pose": "crouch", "item": "flashlight", "expression": "scared"},
+        {"id": "zombie_1", "type": "zombie", "x": 0.78, "y": 0.69, "scale": 1.28, "facing": "left", "pose": "shamble", "expression": "blank", "move_to_x": 0.60}
+      ],
+      "props": [
+        {"type": "hanging_bulb", "x": 0.50, "y": 0.16}
+      ]
+    },
+    {
+      "id": "sc_04",
+      "duration": 7.0,
+      "hud": "DAY 01 • 02:17 AM",
+      "background": "street",
+      "lighting": "moonlight",
+      "weather": "ash",
+      "camera": "pan_right",
+      "narration": "Out the window, the entire street was moving toward my building. One rule saves you on Day One: stay silent.",
+      "caption_style": "warning",
+      "sfx": ["footsteps", "bang"],
+      "actors": [
+        {"id": "zombie_1", "type": "zombie", "x": 0.22, "y": 0.69, "scale": 1.02, "facing": "right", "pose": "shamble", "move_to_x": 0.36},
+        {"id": "zombie_2", "type": "zombie", "x": 0.48, "y": 0.69, "scale": 1.12, "facing": "right", "pose": "shamble", "move_to_x": 0.62},
+        {"id": "zombie_3", "type": "zombie", "x": 0.74, "y": 0.69, "scale": 1.05, "facing": "left", "pose": "shamble", "move_to_x": 0.64}
+      ],
+      "props": [
+        {"type": "car", "x": 0.32, "y": 0.69}
+      ]
+    },
+    {
+      "id": "sc_05",
+      "duration": 7.0,
+      "hud": "DAY 01 • BREACHED",
+      "background": "corridor",
+      "lighting": "emergency",
+      "weather": "embers",
+      "camera": "shake_hard",
+      "narration": "Then his voice cracked into a growl—and the wood behind my barricade snapped right down the middle.",
+      "caption_style": "warning",
+      "sfx": ["scream_sting", "glass_break"],
+      "actors": [
+        {"id": "hero", "type": "human", "x": 0.36, "y": 0.69, "scale": 1.14, "facing": "left", "pose": "run", "item": "backpack", "expression": "shock", "move_to_x": 0.14},
+        {"id": "zombie_1", "type": "zombie", "x": 0.80, "y": 0.69, "scale": 1.38, "facing": "left", "pose": "shamble", "move_to_x": 0.56}
+      ],
+      "props": [
+        {"type": "blood_pool", "x": 0.68, "y": 0.69}
+      ]
+    },
+    {
+      "id": "sc_06",
+      "duration": 6.5,
+      "hud": "DEAD SIGNAL • EP 01",
+      "background": "blackout",
+      "lighting": "flashlight",
+      "weather": "none",
+      "camera": "zoom_out",
+      "narration": "Would you barricade the door or run for the roof? Comment your choice—full episode is live on the channel.",
+      "caption_style": "kinetic",
+      "sfx": ["heartbeat"],
+      "actors": [
+        {"id": "hero", "type": "human", "x": 0.50, "y": 0.69, "scale": 1.22, "facing": "right", "pose": "flashlight", "item": "flashlight", "expression": "scared"}
+      ],
+      "props": []
+    }
+  ]
+}
