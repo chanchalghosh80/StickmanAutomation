@@ -22,7 +22,12 @@ from typing import Dict, List, Optional, Tuple
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-FONT_DIR = Path("C:/Windows/Fonts")
+FONT_DIRS = [
+    Path("C:/Windows/Fonts"),
+    Path("/usr/share/fonts/truetype/dejavu"),
+    Path("/usr/share/fonts/truetype/liberation"),
+    Path("/usr/share/fonts/truetype/freefont"),
+]
 
 
 def _hex_to_rgb(color: str) -> Tuple[int, int, int]:
@@ -35,19 +40,22 @@ def _hex_to_rgb(color: str) -> Tuple[int, int, int]:
 @lru_cache(maxsize=64)
 def _load_font(kind: str, size: int) -> ImageFont.FreeTypeFont:
     candidates = {
-        "display": ["impact.ttf", "bahnschrift.ttf", "arialbd.ttf"],
-        "bold": ["bahnschrift.ttf", "segoeuib.ttf", "arialbd.ttf"],
-        "mono": ["consolab.ttf", "courbd.ttf", "arialbd.ttf"],
-        "serif": ["georgiab.ttf", "georgia.ttf", "arialbd.ttf"],
-    }.get(kind, ["arialbd.ttf", "segoeuib.ttf"])
+        "display": ["impact.ttf", "bahnschrift.ttf", "arialbd.ttf", "DejaVuSans-Bold.ttf", "LiberationSans-Bold.ttf"],
+        "bold": ["bahnschrift.ttf", "segoeuib.ttf", "arialbd.ttf", "DejaVuSans-Bold.ttf", "LiberationSans-Bold.ttf"],
+        "mono": ["consolab.ttf", "courbd.ttf", "arialbd.ttf", "DejaVuSansMono-Bold.ttf", "LiberationMono-Bold.ttf"],
+        "serif": ["georgiab.ttf", "georgia.ttf", "arialbd.ttf", "DejaVuSerif-Bold.ttf", "LiberationSerif-Bold.ttf"],
+    }.get(kind, ["arialbd.ttf", "segoeuib.ttf", "DejaVuSans-Bold.ttf", "LiberationSans-Bold.ttf"])
 
-    for name in candidates:
-        fp = FONT_DIR / name
-        if fp.exists():
-            try:
-                return ImageFont.truetype(str(fp), max(10, int(size)))
-            except OSError:
-                pass
+    for fdir in FONT_DIRS:
+        if not fdir.exists():
+            continue
+        for name in candidates:
+            fp = fdir / name
+            if fp.exists():
+                try:
+                    return ImageFont.truetype(str(fp), max(10, int(size)))
+                except OSError:
+                    pass
     return ImageFont.load_default()
 
 

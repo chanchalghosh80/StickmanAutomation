@@ -103,6 +103,20 @@ python scripts\upload_youtube.py --slot S01 --dry-run
 python scripts\upload_youtube.py --slot S01 --schedule
 ```
 
+### 7. GitHub Actions Cloud Workflow (Fully Automated)
+Two workflows are included under `.github/workflows/`:
+- **[`daily_publish.yml`](.github/workflows/daily_publish.yml)** — Runs every day at **03:30 UTC (09:00 AM IST)** (plus manual **Run workflow** dispatch): generates Gemini scripts, renders MP4/thumbnails on Ubuntu with FFmpeg + DejaVu/Liberation fonts, uploads/schedules to YouTube, saves outputs as 14-day Artifacts, and commits updated storyboards/schedule/dashboard back to `main`.
+- **[`ci.yml`](.github/workflows/ci.yml)** — Compiles Python scripts and validates the 60-day schedule (60 daily Shorts + 30 alternate-day Episodes > 3 min) and all 90 storyboards on every push/PR.
+
+Add these **Repository Secrets** under **GitHub → Settings → Secrets and variables → Actions**:
+| Secret | Value |
+|--------|-------|
+| `GEMINI_API_KEY` | Your Google AI Studio Gemini API key |
+| `YOUTUBE_TOKEN_JSON` | Full JSON contents of local `token.json` (generated once via `python scripts\upload_youtube.py --auth-only`) |
+| `YOUTUBE_CLIENT_SECRET_JSON` | *(Optional)* Full JSON contents of `client_secret.json` |
+
+*(Optional)* Set a repository variable `GEMINI_MODEL` if you want to override the default `gemini-3.5-flash-lite`. If `YOUTUBE_TOKEN_JSON` is not set yet, the workflow safely runs YouTube upload in **dry-run** mode and still uploads the rendered MP4s as workflow artifacts.
+
 ---
 
 ## Audio & Visual Engine Highlights

@@ -242,6 +242,10 @@ async def _edge_tts_to_file(text: str, out_mp3: Path, voice: str, rate: str, pit
 
 
 def _sapi_tts_to_wav(text: str, out_wav: Path) -> bool:
+    import sys
+
+    if sys.platform != "win32":
+        return False
     safe_text = text.replace("'", "''").replace('"', " ")
     ps_script = (
         "Add-Type -AssemblyName System.Speech; "

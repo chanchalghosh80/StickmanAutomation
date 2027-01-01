@@ -28,7 +28,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from generate_story import generate_for_slot
-from upload_youtube import CLIENT_SECRET, upload_slot
+from upload_youtube import has_youtube_credentials, upload_slot
 from video_pipeline import render_storyboard
 
 CONFIG_PATH = ROOT / "config.json"
@@ -159,10 +159,10 @@ def run_auto_publish(
                 print("  [3/3] Skipping upload because --preview draft was requested.")
             else:
                 effective_dry_run = upload_dry_run
-                if not effective_dry_run and not CLIENT_SECRET.exists():
+                if not effective_dry_run and not has_youtube_credentials():
                     print(
-                        f"  [WARN] {CLIENT_SECRET} not found — running YouTube upload in DRY-RUN mode. "
-                        "Save OAuth Desktop credentials as client_secret.json to enable live auto-upload."
+                        "  [WARN] YouTube credentials not found (client_secret.json / token.json / YOUTUBE_TOKEN_JSON) — "
+                        "running YouTube upload in DRY-RUN mode."
                     )
                     effective_dry_run = True
 

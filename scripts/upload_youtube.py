@@ -16,6 +16,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import os
 from pathlib import Path
 from typing import Optional
 
@@ -50,6 +51,16 @@ def _iso_publish_at(date_str: str, time_str: str, tz_name: str) -> Optional[str]
     return utc_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def has_youtube_credentials() -> bool:
+    """True when local OAuth files or GitHub Actions secret env vars are configured."""
+    return (
+        TOKEN_FILE.exists()
+        or CLIENT_SECRET.exists()
+        or bool(os.getenv("YOUTUBE_TOKEN_JSON", "").strip())
+        or bool(os.getenv("YOUTUBE_CLIENT_SECRET_JSON", "").strip())
+    )
+
+
 def _get_service():
     from google.auth.transport.requests import Request
     from google.oauth2.credentials import Credentials
@@ -57,19 +68,33 @@ def _get_service():
     from googleapiclient.discovery import build
 
     creds: Optional[Credentials] = None
+    env_token = os.getenv("YOUTUBE_TOKEN_JSON", "").strip()
     if TOKEN_FILE.exists():
         creds = Credentials.from_authorized_user_file(str(TOKEN_FILE), SCOPES)
+    elif env_token:
+        creds = Credentials.from_authorized_user_info(json.loads(env_token), SCOPES)
+
     if not creds or not creds.valid:
         if creds and creds.expired and creds.refresh_token:
             creds.refresh(Request())
         else:
-            if not CLIENT_SECRET.exists():
+            if os.getenv("CI") or os.getenv("GITHUB_ACTIONS"):
+                raise RuntimeError(
+                    "Headless CI cannot open a browser for OAuth. Run `python scripts/upload_youtube.py --auth-only` "
+                    "locally once, then save the contents of token.json as the YOUTUBE_TOKEN_JSON GitHub Secret."
+                )
+            env_secret = os.getenv("YOUTUBE_CLIENT_SECRET_JSON", "").strip()
+            if CLIENT_SECRET.exists():
+                flow = InstalledAppFlow.from_client_secrets_file(str(CLIENT_SECRET), SCOPES)
+            elif env_secret:
+                flow = InstalledAppFlow.from_client_config(json.loads(env_secret), SCOPES)
+            else:
                 raise FileNotFoundError(
                     f"Missing {CLIENT_SECRET}. Download OAuth Desktop credentials from Google Cloud Console."
                 )
-            flow = InstalledAppFlow.from_client_secrets_file(str(CLIENT_SECRET), SCOPES)
             creds = flow.run_local_server(port=0)
-        TOKEN_FILE.write_text(creds.to_json(), encoding="utf-8")
+        if not (os.getenv("CI") or os.getenv("GITHUB_ACTIONS")):
+            TOKEN_FILE.write_text(creds.to_json(), encoding="utf-8")
     return build("youtube", "v3", credentials=creds)
 
 
