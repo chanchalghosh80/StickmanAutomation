@@ -1,4 +1,4 @@
-"""One-command batch runner for STICKMAN AFTER DARK YouTube automation.
+"""One-command batch runner for Stickman Survival Files YouTube automation.
 
 Examples:
   python run_batch.py --slot S01                  # Render one scheduled Short

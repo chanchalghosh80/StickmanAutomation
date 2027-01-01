@@ -1,4 +1,4 @@
-# 2-Month Content Schedule — STICKMAN AFTER DARK
+# 2-Month Content Schedule — Stickman Survival Files
 
 - **Start Date:** `2027-01-01` (60 days)
 - **Cadence:** 1 Short daily + 1 Episode every alternate day

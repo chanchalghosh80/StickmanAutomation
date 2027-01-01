@@ -1,4 +1,4 @@
-# STICKMAN AFTER DARK — YouTube Horror & Survival Automation
+# Stickman Survival Files — YouTube Horror & Survival Automation
 
 An end-to-end automated YouTube production studio for **Stickman Horror & Survival** storytelling across 4 flagship series, built for **Shorts (30–60 sec, 9:16)** and **Full Episodes (5–10 min, 16:9)** on a **60-day (2-month) upload schedule**.
 

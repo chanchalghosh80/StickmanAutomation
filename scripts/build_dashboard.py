@@ -142,7 +142,7 @@ def build() -> Path:
 <div class="wrap">
   <header>
     <div>
-      <h1><span>STICKMAN</span> AFTER DARK — Automation Studio</h1>
+      <h1><span>STICKMAN</span> SURVIVAL FILES — Automation Studio</h1>
       <div class="subtitle">2-Month Horror &amp; Survival Content Engine · Jan 1 – Mar 1, 2027 · 1 Short Daily + 1 Episode Every Alternate Day</div>
     </div>
     <div id="channelTag" class="subtitle"></div>

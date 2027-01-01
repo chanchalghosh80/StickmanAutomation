@@ -1,4 +1,4 @@
-"""End-to-end auto-generator and YouTube auto-uploader for STICKMAN AFTER DARK.
+"""End-to-end auto-generator and YouTube auto-uploader for Stickman Survival Files.
 
 For each target scheduled slot (e.g. today's Short + alternate-day Episode):
   1. Generate a bespoke script with Gemini (if not already Gemini-generated).
