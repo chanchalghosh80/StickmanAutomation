@@ -6,7 +6,7 @@
     "default_language": "en",
     "default_audio_language": "en",
     "category_id": "24",
-    "privacy_status": "private",
+    "privacy_status": "public",
     "contains_synthetic_media": true,
     "self_declared_made_for_kids": false,
     "logo_path": "assets/branding/logo.jpg",

@@ -1075,7 +1075,7 @@ class StickmanHorrorRenderer:
         # Top-right channel logo + name watermark pill (with series label neatly below)
         top_y = int(h * (0.065 if is_short else 0.05))
         series_y = top_y
-        if self.channel_cfg.get("show_watermark", True):
+        if self.channel_cfg.get("show_watermark", True) and not scene.get("hide_watermark"):
             ch_name = str(self.channel_cfg.get("name", "")).strip()
             logo_sz = max(24, int(unit * (0.044 if is_short else 0.040)))
             logo_img = _load_circular_logo(str(self.logo_path), logo_sz)
@@ -1310,12 +1310,13 @@ class StickmanHorrorRenderer:
             "camera": "static",
             "hud": "",
             "narration": "",
+            "hide_watermark": True,
             "actors": [
                 {
                     "type": "human",
-                    "x": 0.28,
-                    "y": 0.82 if not is_short else 0.78,
-                    "scale": 1.32,
+                    "x": 0.25 if not is_short else 0.28,
+                    "y": 0.90 if not is_short else 0.80,
+                    "scale": 1.12 if not is_short else 1.30,
                     "facing": "right",
                     "pose": tmeta.get("actor_pose", "flashlight"),
                     "item": "flashlight",
@@ -1323,9 +1324,9 @@ class StickmanHorrorRenderer:
                 },
                 {
                     "type": threat_type,
-                    "x": 0.76,
-                    "y": 0.82 if not is_short else 0.78,
-                    "scale": 1.50,
+                    "x": 0.77 if not is_short else 0.75,
+                    "y": 0.90 if not is_short else 0.80,
+                    "scale": 1.22 if not is_short else 1.46,
                     "facing": "left",
                     "pose": "shamble" if threat_type == "zombie" else "float",
                     "expression": "blank",
@@ -1345,15 +1346,17 @@ class StickmanHorrorRenderer:
 
         headline = str(tmeta.get("headline", "SURVIVE")).upper()
         subline = str(tmeta.get("subline", scfg["short_label"])).upper()
-        f_hl = _load_font("display", int((148 if not is_short else 164)))
-        f_sub = _load_font("display", int((60 if not is_short else 68)))
+        f_hl = _load_font("display", int((122 if not is_short else 156)))
+        f_sub = _load_font("display", int((46 if not is_short else 64)))
 
-        cy = int(h * (0.20 if not is_short else 0.165))
-        d.text((w // 2, cy), headline, fill=(255, 255, 255, 255), font=f_hl, anchor="mm", stroke_width=10, stroke_fill=(0, 0, 0, 255))
-        pill_top = cy + int(h * (0.115 if not is_short else 0.068))
-        pill_bot = pill_top + int(h * (0.095 if not is_short else 0.062))
+        cy = int(h * (0.145 if not is_short else 0.165))
+        d.text((w // 2, cy), headline, fill=(255, 255, 255, 255), font=f_hl, anchor="mm", stroke_width=9, stroke_fill=(0, 0, 0, 255))
+        pill_top = cy + int(h * (0.100 if not is_short else 0.068))
+        pill_bot = pill_top + int(h * (0.088 if not is_short else 0.060))
+        sub_w = d.textlength(subline, font=f_sub)
+        half_pw = min(int(w * 0.42), max(int(w * 0.24), int(sub_w * 0.5 + 48)))
         d.rounded_rectangle(
-            (w // 2 - int(w * 0.36), pill_top, w // 2 + int(w * 0.36), pill_bot),
+            (w // 2 - half_pw, pill_top, w // 2 + half_pw, pill_bot),
             radius=14,
             fill=(*accent, 240),
         )
