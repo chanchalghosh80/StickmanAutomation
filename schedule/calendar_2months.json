@@ -41,7 +41,7 @@
       ],
       "storyboard_path": "storyboards/episodes/E01_zombie_ep1.json",
       "output_video": "output/episodes/E01_zombie_ep1.mp4",
-      "status": "planned",
+      "status": "rendered",
       "tags": [
         "stickman horror",
         "stickman survival",
@@ -49,7 +49,8 @@
         "scary stories animated",
         "horror animation",
         "survival story"
-      ]
+      ],
+      "thumbnail_path": "output/thumbnails/E01_zombie_ep1.png"
     },
     {
       "id": "S01",
@@ -72,7 +73,7 @@
       "chapter_outline": [],
       "storyboard_path": "storyboards/shorts/S01_zombie.json",
       "output_video": "output/shorts/S01_zombie.mp4",
-      "status": "planned",
+      "status": "rendered",
       "tags": [
         "shorts",
         "stickman horror",
@@ -80,7 +81,8 @@
         "zombie apocalypse",
         "scary animation",
         "horror twist"
-      ]
+      ],
+      "thumbnail_path": "output/thumbnails/S01_zombie.png"
     },
     {
       "id": "S02",
