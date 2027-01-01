@@ -41,7 +41,7 @@
       ],
       "storyboard_path": "storyboards/episodes/E01_zombie_ep1.json",
       "output_video": "output/episodes/E01_zombie_ep1.mp4",
-      "status": "rendered",
+      "status": "uploaded",
       "tags": [
         "stickman horror",
         "stickman survival",
@@ -50,7 +50,10 @@
         "horror animation",
         "survival story"
       ],
-      "thumbnail_path": "output/thumbnails/E01_zombie_ep1.png"
+      "thumbnail_path": "output/thumbnails/E01_zombie_ep1.png",
+      "youtube_id": "_7OipgQc4aE",
+      "youtube_url": "https://youtu.be/_7OipgQc4aE",
+      "uploaded_at": "2027-01-01T14:54:43.986416+00:00"
     },
     {
       "id": "S01",
@@ -73,7 +76,7 @@
       "chapter_outline": [],
       "storyboard_path": "storyboards/shorts/S01_zombie.json",
       "output_video": "output/shorts/S01_zombie.mp4",
-      "status": "rendered",
+      "status": "uploaded",
       "tags": [
         "shorts",
         "stickman horror",
@@ -82,7 +85,10 @@
         "scary animation",
         "horror twist"
       ],
-      "thumbnail_path": "output/thumbnails/S01_zombie.png"
+      "thumbnail_path": "output/thumbnails/S01_zombie.png",
+      "youtube_id": "VB4d9i47i7k",
+      "youtube_url": "https://youtu.be/VB4d9i47i7k",
+      "uploaded_at": "2027-01-01T14:54:50.430959+00:00"
     },
     {
       "id": "S02",
