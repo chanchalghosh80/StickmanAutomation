@@ -111,7 +111,7 @@
       "chapter_outline": [],
       "storyboard_path": "storyboards/shorts/S02_trapped.json",
       "output_video": "output/shorts/S02_trapped.mp4",
-      "status": "planned",
+      "status": "scheduled",
       "tags": [
         "shorts",
         "stickman horror",
@@ -119,7 +119,11 @@
         "30 days trapped",
         "scary animation",
         "horror twist"
-      ]
+      ],
+      "thumbnail_path": "output/thumbnails/S02_trapped.png",
+      "youtube_id": "O_7L0_PpEO0",
+      "youtube_url": "https://youtu.be/O_7L0_PpEO0",
+      "uploaded_at": "2027-01-02T10:47:09.049871+00:00"
     },
     {
       "id": "E02",
